@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Click4Tudo Receitas — Livraria Digital de Gastronomia</title>
+    <meta
+      name="description"
+      content="Receitas de confeitaria, padaria e culinária da Click4Tudo. Reescala de porções, calculadora de custos, lista de compras e modo cozinha offline."
+    />
+    <meta property="og:title" content="Click4Tudo Receitas — Livraria Digital de Gastronomia" />
+    <meta
+      property="og:description"
+      content="Receitas de confeitaria, padaria e culinária com calculadora de custos e modo cozinha offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#020F22" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Click4Tudo" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    
+      <link rel="stylesheet" href="./react-example.css" />
+      <link rel="apple-touch-icon" href="./icon-192.png" />
+  <style id="c4t-gate-style">
+#c4t-gate{position:fixed;inset:0;z-index:2147483000;display:none;align-items:center;justify-content:center;overflow-y:auto;background:radial-gradient(1200px 600px at 50% -10%,rgba(232,179,60,.14),transparent 60%),#020F22;padding:24px 16px;box-sizing:border-box}
+#c4t-gate *{box-sizing:border-box}
+.c4t-gate-card{width:100%;max-width:28rem;background:rgba(2,15,34,.92);border:1px solid rgba(255,255,255,.1);border-radius:1rem;padding:1.5rem;box-shadow:0 25px 50px -12px rgba(0,0,0,.6);color:#e2e8f0;font-family:inherit}
+.c4t-gate-logo{display:block;margin:0 auto;width:4rem;height:4rem;border-radius:9999px;box-shadow:0 0 0 1px rgba(232,179,60,.55),0 4px 14px rgba(0,0,0,.45)}
+.c4t-gate-card h1{margin:.9rem 0 0;text-align:center;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:700;color:#E8B33C}
+.c4t-gate-sub{margin:.6rem 0 0;text-align:center;font-size:.875rem;line-height:1.55;color:#cbd5e1}
+.c4t-gate-sub strong{color:#fff}
+.c4t-gate-label{display:block;margin-top:1.1rem;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.c4t-gate-card input[type=email],.c4t-gate-card textarea{margin-top:.4rem;width:100%;border-radius:.75rem;border:1px solid rgba(255,255,255,.15);background:rgba(0,0,0,.4);padding:.65rem .8rem;font-size:.875rem;color:#fff;outline:none}
+.c4t-gate-card input[type=email]:focus,.c4t-gate-card textarea:focus{border-color:#E8B33C}
+.c4t-gate-erro{margin:.5rem 0 0;font-size:.85rem;line-height:1.5;color:#f87171;empty:none}
+.c4t-gate-erro:empty{display:none}
+#c4t-gate-ativar{margin-top:.8rem;width:100%;border:0;border-radius:.75rem;background:#E8B33C;padding:.8rem 1rem;font-size:.9rem;font-weight:700;color:#020F22;cursor:pointer}
+#c4t-gate-ativar:disabled{opacity:.4;cursor:not-allowed}
+.c4t-gate-nota{margin:.55rem 0 0;text-align:center;font-size:.72rem;color:#94a3b8}
+.c4t-gate-det{margin-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);padding-top:1rem}
+.c4t-gate-det summary{cursor:pointer;text-align:center;font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#64748b}
+.c4t-gate-codlabel{margin:1rem 0 0;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.c4t-gate-cod{margin-top:.4rem;border:1px solid rgba(232,179,60,.4);background:rgba(0,0,0,.4);border-radius:.75rem;padding:.7rem;text-align:center;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.05rem;font-weight:700;letter-spacing:.12em;color:#E8B33C;user-select:all}
+.c4t-gate-btn2{margin-top:.8rem;width:100%;border:1px solid rgba(232,179,60,.6);background:transparent;border-radius:.75rem;padding:.8rem 1rem;font-size:.9rem;font-weight:700;color:#E8B33C;cursor:pointer}
+.c4t-gate-rodape{margin:1.2rem 0 0;font-size:.72rem;line-height:1.55;color:#94a3b8}
+</style>
+<script>window.__C4T_GATE={app:'receitas',nome:'Click4Tudo Receitas'};</script>
+<script defer src="./gate.js"></script>
+  </head>
+  <body class="bg-[#020F22] text-slate-100 antialiased selection:bg-[#E8B33C]/30 selection:text-[#E8B33C]">
+<div id="c4t-gate" style="display:none">
+  <div class="c4t-gate-card">
+    <img class="c4t-gate-logo" src="./marca/logo-app.png" alt="Logotipo do app" />
+    <h1>Ative o seu app</h1>
+    <p class="c4t-gate-sub">Digite o <strong>e-mail usado na compra</strong> e o app se ativa sozinho, na hora. A sua licença vale para o <strong>celular + o computador</strong>.</p>
+    <label class="c4t-gate-label" for="c4t-gate-email">E-mail da compra</label>
+    <input id="c4t-gate-email" type="email" inputmode="email" autocomplete="email" placeholder="voce@exemplo.com" />
+    <p id="c4t-gate-erro" class="c4t-gate-erro"></p>
+    <button id="c4t-gate-ativar" type="button">Ativar automaticamente</button>
+    <p class="c4t-gate-nota">Precisa de internet só neste momento. Depois, o app funciona offline.</p>
+    <details class="c4t-gate-det">
+      <summary>Ou ative com uma chave do suporte</summary>
+      <p class="c4t-gate-codlabel">Código deste aparelho/navegador</p>
+      <div id="c4t-gate-codigo" class="c4t-gate-cod">...</div>
+      <label class="c4t-gate-label" for="c4t-gate-chave">Chave de ativação recebida</label>
+      <textarea id="c4t-gate-chave" rows="3" placeholder="Cole aqui a chave enviada pelo suporte"></textarea>
+      <p id="c4t-gate-erro-chave" class="c4t-gate-erro"></p>
+      <button id="c4t-gate-ativar-chave" type="button" class="c4t-gate-btn2">Ativar com a chave</button>
+    </details>
+    <p class="c4t-gate-rodape">A licença só funciona nos seus aparelhos. Trocou de aparelho? Fale com o suporte que liberamos o novo, sem custo.</p>
+  </div>
+</div>
+<script>try{var g=document.getElementById('c4t-gate');g.style.display=localStorage.getItem('c4t_web_licenca')?'none':'flex';}catch(e){document.getElementById('c4t-gate').style.display='flex';}</script>
+
+    <div id="root"></div>
+      <script src="./app.js"></script>
+  
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+</body>
+</html>

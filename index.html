@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click4Tudo — Apps</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #020F22; color: #F5EFE0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 48px 20px; }
+  h1 { font-size: 2rem; letter-spacing: .5px; text-align: center; }
+  h1 .gold { color: #E8B33C; }
+  p.sub { margin-top: 10px; color: #B9C4D4; text-align: center; font-size: .95rem; letter-spacing: 2px; text-transform: uppercase; }
+  .cards { margin-top: 40px; display: grid; gap: 18px; width: 100%; max-width: 560px; }
+  a.card { display: block; background: #0A1E3C; border: 1px solid #E8B33C55; border-radius: 14px; padding: 22px 24px; color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+  a.card:hover { border-color: #E8B33C; transform: translateY(-2px); }
+  a.card h2 { font-size: 1.25rem; color: #E8B33C; }
+  a.card p { margin-top: 6px; color: #D7DEE9; font-size: .95rem; line-height: 1.45; }
+  footer { margin-top: 44px; color: #7E8CA3; font-size: .8rem; text-align: center; }
+</style>
+</head>
+<body>
+  <h1>Click<span class="gold">4</span>Tudo</h1>
+  <p class="sub">Livraria Digital de Gastronomia</p>
+  <div class="cards">
+    <a class="card" href="./receitas/">
+      <h2>Click4Tudo Receitas</h2>
+      <p>Receitas, fichas técnicas, custos e conversão de medidas — o app básico da Click4Tudo.</p>
+    </a>
+    <a class="card" href="./producao/">
+      <h2>Click4Tudo Produção</h2>
+      <p>Planejamento e controle de produção para padarias e confeitarias.</p>
+    </a>
+    <a class="card" href="./escalas/">
+      <h2>Click4Tudo Escalas 5x2</h2>
+      <p>Montagem de escalas de trabalho 5x2 conforme a nova legislação, com calendário e relatórios.</p>
+    </a>
+  </div>
+  <footer>Aprenda &bull; Prepare &bull; Transforme</footer>
+</body>
+</html>
