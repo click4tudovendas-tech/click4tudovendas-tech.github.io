@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="MisePro, da Click4Tudo: sistema de fichas técnicas e produção para padarias e confeitarias. Planos a partir de R$ 39,90/mês, com +300 receitas prontas." />
+    <link rel="icon" href="data:," />
+    <title>MisePro — Planos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy: #0a2540;
+        --navy-deep: #071a30;
+        --navy-soft: #12365c;
+        --gold: #c9a227;
+        --gold-soft: #e7c65a;
+        --bg: #f4f6f9;
+        --surface: #ffffff;
+        --surface-alt: #eef1f6;
+        --ink: #16283d;
+        --ink-soft: #4c5f76;
+        --line: #dbe2ec;
+        --check: #1c7a3d;
+        --dash: #9db0c4;
+        --hero-ink: #ffffff;
+        --hero-soft: #c3d2e4;
+        --shadow: 0 18px 40px rgba(10, 37, 64, 0.10);
+        --shadow-pop: 0 24px 55px rgba(10, 37, 64, 0.20);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #081627;
+          --surface: #0e2a47;
+          --surface-alt: #0a2140;
+          --ink: #eef3f9;
+          --ink-soft: #a9bccd;
+          --line: #24466b;
+          --check: #5fce85;
+          --dash: #5f7692;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+          --shadow-pop: 0 24px 55px rgba(0, 0, 0, 0.5);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .brand-name { font-family: "Sora", "Manrope", sans-serif; }
+      img { max-width: 100%; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Herói ---------- */
+      .hero {
+        background: var(--navy);
+        color: var(--hero-ink);
+        padding: 56px 0 64px;
+        border-bottom: 4px solid var(--gold);
+      }
+      .brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+      .brand-name { font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+      .brand-name .pro { color: var(--gold); }
+      .brand-from { font-size: 1rem; font-weight: 600; color: var(--hero-soft); letter-spacing: 0.04em; text-transform: uppercase; }
+      .hero h1 {
+        font-size: clamp(1.7rem, 4.4vw, 2.6rem);
+        font-weight: 700;
+        line-height: 1.18;
+        letter-spacing: -0.01em;
+        margin: 26px 0 14px;
+        max-width: 720px;
+      }
+      .hero h1 em { font-style: normal; color: var(--gold-soft); }
+      .hero p.lead { font-size: 1.08rem; color: var(--hero-soft); max-width: 640px; margin: 0 0 28px; }
+      .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 34px; padding: 0; list-style: none; }
+      .badges li {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid rgba(201, 162, 39, 0.55);
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--hero-ink);
+        font-weight: 700; font-size: 0.92rem;
+        padding: 9px 14px; border-radius: 999px;
+        min-height: 40px;
+      }
+      .badges li::before {
+        content: ""; width: 8px; height: 8px; border-radius: 50%;
+        background: var(--gold); flex: none;
+      }
+      .hero-cta {
+        display: inline-flex; align-items: center; justify-content: center;
+        background: var(--gold); color: var(--navy-deep);
+        font-family: "Sora", sans-serif; font-weight: 700; font-size: 1.02rem;
+        text-decoration: none; padding: 14px 28px; border-radius: 10px;
+        min-height: 52px;
+      }
+      .hero-cta:hover { background: var(--gold-soft); }
+
+      /* ---------- Seções ---------- */
+      section { padding: 64px 0; }
+      .section-head { max-width: 680px; margin-bottom: 36px; }
+      .section-head h2 { font-size: clamp(1.55rem, 3.6vw, 2.15rem); font-weight: 700; letter-spacing: -0.01em; margin: 0 0 10px; }
+      .section-head p { color: var(--ink-soft); margin: 0; font-size: 1.02rem; }
+
+      /* ---------- Alternador de ciclo ---------- */
+      .cycle-toggle {
+        display: inline-flex; gap: 4px;
+        background: var(--surface-alt);
+        border: 1px solid var(--line);
+        border-radius: 999px; padding: 4px;
+        margin-bottom: 34px;
+      }
+      .cycle-toggle button {
+        appearance: none; border: 0; cursor: pointer;
+        font-family: "Sora", sans-serif; font-weight: 700; font-size: 0.98rem;
+        padding: 10px 26px; border-radius: 999px; min-height: 44px;
+        background: transparent; color: var(--ink-soft);
+      }
+      .cycle-toggle button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+      .cycle-toggle button .save { color: var(--gold); font-size: 0.82rem; font-weight: 800; margin-left: 6px; }
+      .cycle-toggle button[aria-pressed="true"] .save { color: var(--gold-soft); }
+
+      /* ---------- Cartões de planos ---------- */
+      .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+      .plan {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 30px 26px 28px;
+        display: flex; flex-direction: column;
+        position: relative;
+        box-shadow: var(--shadow);
+      }
+      .plan.popular {
+        border: 2px solid var(--gold);
+        box-shadow: var(--shadow-pop);
+      }
+      .plan .tag {
+        position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+        background: var(--gold); color: var(--navy-deep);
+        font-family: "Sora", sans-serif; font-weight: 800; font-size: 0.8rem;
+        letter-spacing: 0.05em; text-transform: uppercase;
+        padding: 6px 16px; border-radius: 999px; white-space: nowrap;
+      }
+      .plan h3 { font-size: 1.3rem; font-weight: 700; margin: 4px 0 2px; }
+      .plan .devices { color: var(--ink-soft); font-weight: 600; font-size: 0.92rem; margin: 0 0 18px; }
+      .price { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+      .price .value { font-family: "Sora", sans-serif; font-size: 2.15rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+      .price .period { color: var(--ink-soft); font-weight: 700; font-size: 1rem; }
+      .price-equiv { color: var(--ink-soft); font-size: 0.9rem; margin: 6px 0 20px; min-height: 1.4em; }
+      .price-equiv strong { color: var(--ink); }
+      .plan ul { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 11px; }
+      .plan ul li { display: flex; gap: 10px; font-size: 0.96rem; }
+      .plan ul li::before {
+        content: "✓"; flex: none;
+        width: 20px; height: 20px; border-radius: 50%;
+        background: rgba(201, 162, 39, 0.16); color: #8a6d14;
+        font-size: 0.78rem; font-weight: 800;
+        display: inline-flex; align-items: center; justify-content: center;
+        margin-top: 2px;
+      }
+      @media (prefers-color-scheme: dark) {
+        .plan ul li::before { color: var(--gold-soft); }
+      }
+      .plan ul li strong { font-weight: 800; }
+      .btn-assinar {
+        margin-top: auto;
+        display: flex; align-items: center; justify-content: center;
+        background: var(--navy); color: #fff;
+        font-family: "Sora", sans-serif; font-weight: 700; font-size: 1.02rem;
+        text-decoration: none; padding: 14px 20px; border-radius: 10px;
+        min-height: 52px;
+      }
+      .btn-assinar:hover { background: var(--navy-soft); }
+      .plan.popular .btn-assinar { background: var(--gold); color: var(--navy-deep); }
+      .plan.popular .btn-assinar:hover { background: var(--gold-soft); }
+      .plans-note { text-align: center; color: var(--ink-soft); margin: 26px auto 0; max-width: 620px; font-size: 0.98rem; }
+
+      /* ---------- Tabela comparativa ---------- */
+      .compare-section { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .compare-table { width: 100%; border-collapse: collapse; table-layout: fixed; background: var(--surface); }
+      .compare-table th, .compare-table td { padding: 13px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+      .compare-table thead th {
+        font-family: "Sora", sans-serif; font-size: 0.98rem; font-weight: 700;
+        text-align: center; border-bottom: 2px solid var(--gold);
+      }
+      .compare-table thead th:first-child { text-align: left; }
+      .compare-table thead th.hl { color: #8a6d14; }
+      @media (prefers-color-scheme: dark) { .compare-table thead th.hl { color: var(--gold-soft); } }
+      .compare-table tbody th { font-weight: 600; text-align: left; font-size: 0.95rem; }
+      .compare-table td { text-align: center; font-size: 1.05rem; }
+      .compare-table .yes { color: var(--check); font-weight: 800; }
+      .compare-table .no { color: var(--dash); }
+      .compare-table .num { font-family: "Sora", sans-serif; font-weight: 700; font-size: 1rem; }
+      .compare-table tbody tr:last-child th, .compare-table tbody tr:last-child td { border-bottom: 0; }
+
+      /* ---------- Pré-Passagem ---------- */
+      .prepass {
+        background: var(--navy); color: var(--hero-ink);
+        border-top: 4px solid var(--gold); border-bottom: 4px solid var(--gold);
+      }
+      .prepass .exclusive {
+        display: inline-block;
+        border: 1px solid var(--gold); color: var(--gold-soft);
+        font-family: "Sora", sans-serif; font-weight: 700; font-size: 0.82rem;
+        letter-spacing: 0.06em; text-transform: uppercase;
+        padding: 7px 14px; border-radius: 999px; margin-bottom: 18px;
+      }
+      .prepass h2 { color: var(--gold); font-size: clamp(1.9rem, 4.6vw, 2.7rem); font-weight: 800; letter-spacing: 0.01em; margin: 0 0 14px; }
+      .prepass .intro { color: var(--hero-soft); max-width: 760px; font-size: 1.05rem; margin: 0 0 40px; }
+      .prepass .intro strong { color: #fff; }
+      .prepass h3 { color: #fff; font-size: 1.25rem; margin: 0 0 20px; }
+      .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 48px; }
+      .step {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 14px; padding: 22px 18px;
+      }
+      .step .n {
+        font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.5rem;
+        color: var(--gold); display: block; margin-bottom: 10px;
+      }
+      .step p { margin: 0; font-size: 0.95rem; color: var(--hero-soft); }
+      .step p strong { color: #fff; }
+      .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 28px; list-style: none; margin: 0; padding: 0; }
+      .benefits li { display: flex; gap: 12px; }
+      .benefits li::before {
+        content: "✓"; flex: none;
+        width: 24px; height: 24px; border-radius: 50%;
+        background: var(--gold); color: var(--navy-deep);
+        font-size: 0.85rem; font-weight: 800;
+        display: inline-flex; align-items: center; justify-content: center;
+        margin-top: 2px;
+      }
+      .benefits p { margin: 0; color: var(--hero-soft); font-size: 0.98rem; }
+      .benefits strong { color: #fff; display: block; font-size: 1.02rem; margin-bottom: 2px; }
+
+      /* ---------- Diferenciais ---------- */
+      .diffs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .diff {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; padding: 28px 24px; box-shadow: var(--shadow);
+      }
+      .diff .big {
+        font-family: "Sora", sans-serif; font-size: 1.45rem; font-weight: 800;
+        color: var(--navy); margin: 0 0 10px; letter-spacing: -0.01em;
+      }
+      @media (prefers-color-scheme: dark) { .diff .big { color: var(--gold-soft); } }
+      .diff p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+      .versus {
+        margin-top: 26px;
+        background: var(--navy); color: var(--hero-ink);
+        border-radius: 16px; padding: 26px 28px;
+        font-size: 1.05rem; line-height: 1.6;
+      }
+      .versus strong { color: var(--gold-soft); }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        background: var(--navy-deep); color: var(--hero-soft);
+        padding: 34px 0; text-align: center;
+      }
+      footer .f-brand { font-family: "Sora", sans-serif; color: #fff; font-weight: 700; font-size: 1.05rem; margin: 0 0 6px; }
+      footer .f-brand .pro { color: var(--gold); }
+      footer p { margin: 0; font-size: 0.92rem; }
+
+      /* ---------- Responsivo ---------- */
+      @media (max-width: 900px) {
+        .plans { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+        .plan.popular { order: -1; }
+        .steps { grid-template-columns: repeat(2, 1fr); }
+        .diffs { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+        section { padding: 52px 0; }
+      }
+      @media (max-width: 560px) {
+        .steps { grid-template-columns: 1fr; }
+        .benefits { grid-template-columns: 1fr; }
+        .compare-table th, .compare-table td { padding: 11px 6px; }
+        .compare-table thead th { font-size: 0.78rem; overflow-wrap: anywhere; }
+        .compare-table tbody th { font-size: 0.86rem; }
+        .cycle-toggle button { padding: 10px 18px; }
+        .hero { padding: 44px 0 52px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ HERÓI ============ -->
+    <header class="hero">
+      <div class="wrap">
+        <div class="brand">
+          <span class="brand-name">Mise<span class="pro">Pro</span></span>
+          <span class="brand-from">da Click4Tudo</span>
+        </div>
+        <h1>Fichas técnicas e produção da sua padaria ou confeitaria, <em>num só lugar</em>.</h1>
+        <p class="lead">O MisePro organiza o custo de cada receita, o preço de venda e o dia a dia da produção — do cálculo da ficha à pré-mistura separada na véspera.</p>
+        <ul class="badges">
+          <li>App instalável — Android e web</li>
+          <li>Funciona com e sem internet</li>
+          <li>+300 receitas prontas inclusas</li>
+        </ul>
+        <a class="hero-cta" href="#planos">Ver os planos</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ PLANOS ============
+        COMO PREENCHER OS LINKS DE CHECKOUT (6 links = 3 planos × 2 ciclos):
+        Cada botão "Assinar" tem href="#" e dois atributos:
+          data-checkout-mensal="#"  -> substituir pelo link de cobrança do plano no ciclo MENSAL
+          data-checkout-anual="#"   -> substituir pelo link de cobrança do plano no ciclo ANUAL
+        O script no fim da página copia para o href do botão o atributo do ciclo
+        selecionado no alternador Mensal/Anual. Basta trocar os "#" pelos links
+        reais da plataforma de cobrança (um por plano e por ciclo).
+      -->
+      <section id="planos">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Planos e preços</h2>
+            <p>Escolha o plano pelo tamanho da sua operação. Todos incluem as fichas técnicas completas e as +300 receitas prontas.</p>
+          </div>
+
+          <div class="cycle-toggle" role="group" aria-label="Ciclo de cobrança">
+            <button type="button" id="btn-mensal" aria-pressed="true">Mensal</button>
+            <button type="button" id="btn-anual" aria-pressed="false">Anual<span class="save">−20%</span></button>
+          </div>
+
+          <div class="plans">
+            <!-- Essencial -->
+            <article class="plan">
+              <h3>Essencial</h3>
+              <p class="devices">1 aparelho</p>
+              <div class="price">
+                <span class="value" data-mensal="R$ 39,90" data-anual="R$ 383">R$ 39,90</span>
+                <span class="period" data-mensal="/mês" data-anual="/ano">/mês</span>
+              </div>
+              <p class="price-equiv" data-mensal="cobrado todo mês" data-anual="equivale a <strong>R$ 31,90/mês</strong>">cobrado todo mês</p>
+              <ul>
+                <li><span><strong>App Fichas Técnicas completo</strong> — custo, preço de venda, margem, CMV, lista de compras e ficha em PDF</span></li>
+                <li><span><strong>+300 receitas prontas</strong> já dentro do app</span></li>
+                <li><span>Funciona <strong>com e sem internet</strong></span></li>
+              </ul>
+              <!-- CHECKOUT Essencial Mensal: https://pay.hotmart.com/E108745887M?off=ih0fosgu -->
+              <!-- CHECKOUT Essencial Anual: https://pay.hotmart.com/E108745887M?off=vd9t4ozl -->
+              <a class="btn-assinar" href="https://pay.hotmart.com/E108745887M?off=ih0fosgu" data-checkout-mensal="https://pay.hotmart.com/E108745887M?off=ih0fosgu" data-checkout-anual="https://pay.hotmart.com/E108745887M?off=vd9t4ozl">Assinar</a>
+            </article>
+
+            <!-- Profissional -->
+            <article class="plan popular">
+              <span class="tag">Mais Popular</span>
+              <h3>Profissional</h3>
+              <p class="devices">2 aparelhos</p>
+              <div class="price">
+                <span class="value" data-mensal="R$ 79,90" data-anual="R$ 767">R$ 79,90</span>
+                <span class="period" data-mensal="/mês" data-anual="/ano">/mês</span>
+              </div>
+              <p class="price-equiv" data-mensal="cobrado todo mês" data-anual="equivale a <strong>R$ 63,90/mês</strong>">cobrado todo mês</p>
+              <ul>
+                <li><span><strong>Tudo do Essencial</strong></span></li>
+                <li><span><strong>Fichas PRO</strong> — rótulo nutricional padrão ANVISA em PDF, alergênicos automáticos, fator de perda/quebra, CMV e margem avançados, dashboard, ficha com QR Code, validade e armazenamento</span></li>
+                <li><span><strong>App Produção</strong> — planejamento e escala de produção</span></li>
+              </ul>
+              <!-- CHECKOUT Profissional Mensal: https://pay.hotmart.com/E108745887M?off=bx4iuxc0 -->
+              <!-- CHECKOUT Profissional Anual: https://pay.hotmart.com/E108745887M?off=6whp2dpv -->
+              <a class="btn-assinar" href="https://pay.hotmart.com/E108745887M?off=bx4iuxc0" data-checkout-mensal="https://pay.hotmart.com/E108745887M?off=bx4iuxc0" data-checkout-anual="https://pay.hotmart.com/E108745887M?off=6whp2dpv">Assinar</a>
+            </article>
+
+            <!-- Gestão -->
+            <article class="plan">
+              <h3>Gestão</h3>
+              <p class="devices">5 aparelhos</p>
+              <div class="price">
+                <span class="value" data-mensal="R$ 129,90" data-anual="R$ 1.247">R$ 129,90</span>
+                <span class="period" data-mensal="/mês" data-anual="/ano">/mês</span>
+              </div>
+              <p class="price-equiv" data-mensal="cobrado todo mês" data-anual="equivale a <strong>R$ 103,90/mês</strong>">cobrado todo mês</p>
+              <ul>
+                <li><span><strong>Tudo do Profissional</strong></span></li>
+                <li><span><strong>PRÉ-PASSAGEM</strong> exclusiva — a separação de secos × líquidos que protege a sua fórmula</span></li>
+                <li><span><strong>Nome e logo da sua empresa</strong> dentro do app (white-label)</span></li>
+                <li><span><strong>Suporte prioritário</strong></span></li>
+              </ul>
+              <!-- CHECKOUT Gestão Mensal: https://pay.hotmart.com/E108745887M?off=uzxdfxhq -->
+              <!-- CHECKOUT Gestão Anual: https://pay.hotmart.com/E108745887M?off=2hg70r9s -->
+              <a class="btn-assinar" href="https://pay.hotmart.com/E108745887M?off=uzxdfxhq" data-checkout-mensal="https://pay.hotmart.com/E108745887M?off=uzxdfxhq" data-checkout-anual="https://pay.hotmart.com/E108745887M?off=2hg70r9s">Assinar</a>
+            </article>
+          </div>
+
+          <p class="plans-note">Cancele quando quiser: o acesso continua até o fim do período já pago. Sem taxa de instalação.</p>
+        </div>
+      </section>
+
+      <!-- ============ COMPARATIVO ============ -->
+      <section class="compare-section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Compare os planos</h2>
+            <p>Tudo o que cada plano inclui, lado a lado.</p>
+          </div>
+          <table class="compare-table">
+            <colgroup>
+              <col style="width:40%" /><col style="width:20%" /><col style="width:20%" /><col style="width:20%" />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Função</th>
+                <th scope="col">Essencial</th>
+                <th scope="col" class="hl">Profissional</th>
+                <th scope="col">Gestão</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Fichas técnicas completas (custo, preço, margem, CMV, PDF)</th>
+                <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">+300 receitas prontas</th>
+                <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">Funciona com e sem internet</th>
+                <td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">Rótulo ANVISA + alergênicos automáticos</th>
+                <td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">CMV/margem avançados, dashboard e ficha com QR Code</th>
+                <td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">App Produção</th>
+                <td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">Pré-Passagem (separa secos × líquidos, etiqueta com validade)</th>
+                <td class="no">—</td><td class="no">—</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">White-label (nome e logo da sua empresa no app)</th>
+                <td class="no">—</td><td class="no">—</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">Suporte prioritário</th>
+                <td class="no">—</td><td class="no">—</td><td class="yes">✓</td>
+              </tr>
+              <tr>
+                <th scope="row">Aparelhos inclusos</th>
+                <td class="num">1</td><td class="num">2</td><td class="num">5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ PRÉ-PASSAGEM ============ -->
+      <section class="prepass">
+        <div class="wrap">
+          <span class="exclusive">Exclusivo do plano Gestão</span>
+          <h2>PRÉ-PASSAGEM</h2>
+          <p class="intro">A Pré-Passagem é a função de pré-pesagem e pré-mistura usada em <strong>produção central de verdade</strong> — nenhum concorrente tem. O ChefPro é só ficha e custo; o MisePro organiza o setor inteiro de pré-passagem da sua produção.</p>
+
+          <h3>Como funciona</h3>
+          <div class="steps">
+            <div class="step">
+              <span class="n">1</span>
+              <p>O gerente <strong>escolhe a receita no sistema</strong> e manda gerar a pré-passagem.</p>
+            </div>
+            <div class="step">
+              <span class="n">2</span>
+              <p>O sistema <strong>separa automaticamente</strong> os ingredientes secos × líquidos.</p>
+            </div>
+            <div class="step">
+              <span class="n">3</span>
+              <p>A gerência fica com a <strong>receita completa</strong> em mãos e entrega ao funcionário só a folha dos ingredientes secos para ele separar e pesar.</p>
+            </div>
+            <div class="step">
+              <span class="n">4</span>
+              <p>O sistema gera a <strong>etiqueta dos ingredientes líquidos</strong> para colar na pré-mistura separada, com a data de validade já impressa.</p>
+            </div>
+          </div>
+
+          <h3>Por que ela vale o plano Gestão</h3>
+          <ul class="benefits">
+            <li><p><strong>A fórmula não vaza</strong>O funcionário executa sem nunca ver a receita completa — o segredo da casa fica com a gerência.</p></li>
+            <li><p><strong>Cria um setor de pré-passagem de verdade</strong>A padaria ou o supermercado organiza a pré-pesagem como uma indústria, com folha de separação e etiqueta padronizadas.</p></li>
+            <li><p><strong>Produção mais rápida</strong>Pré-misturas separadas na véspera agilizam o dia seguinte.</p></li>
+            <li><p><strong>Menos erro</strong>Nada de pesagem correndo na hora do pico — a separação é conferida com calma.</p></li>
+            <li><p><strong>Etiqueta com validade impressa</strong>Controle sanitário e rastreabilidade da pré-mistura, padrão de indústria.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ DIFERENCIAIS ============ -->
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Por que o MisePro</h2>
+            <p>O que você recebe aqui e não encontra no concorrente.</p>
+          </div>
+          <div class="diffs">
+            <article class="diff">
+              <p class="big">+300 receitas prontas</p>
+              <p>O app já nasce cheio de receitas de confeitaria e padaria testadas. O ChefPro abre vazio — lá, o cliente cadastra tudo do zero.</p>
+            </article>
+            <article class="diff">
+              <p class="big">Com e sem internet</p>
+              <p>Trabalha na cozinha mesmo sem sinal e atualiza automaticamente quando conecta. Nunca fica parado, nem desatualizado.</p>
+            </article>
+            <article class="diff">
+              <p class="big">Feito por quem produz</p>
+              <p>Criado por um gerente de produção de padaria e confeitaria em atividade — não por uma empresa de software.</p>
+            </article>
+          </div>
+          <div class="versus">
+            O ChefPro cobra a partir de <strong>R$ 47,90/mês</strong> só por fichas técnicas, abrindo vazio. O MisePro parte de <strong>R$ 39,90/mês</strong> com fichas + produção + 300 receitas prontas.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer>
+      <div class="wrap">
+        <p class="f-brand">Mise<span class="pro">Pro</span> — um produto Click4Tudo · Livraria Digital de Gastronomia</p>
+        <p>© 2026 Click4Tudo. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Alternador Mensal/Anual: troca preços exibidos e o href dos botões "Assinar".
+      (function () {
+        var btnMensal = document.getElementById('btn-mensal');
+        var btnAnual = document.getElementById('btn-anual');
+
+        function setCycle(cycle) {
+          btnMensal.setAttribute('aria-pressed', cycle === 'mensal' ? 'true' : 'false');
+          btnAnual.setAttribute('aria-pressed', cycle === 'anual' ? 'true' : 'false');
+
+          var swap = document.querySelectorAll('[data-mensal]');
+          for (var i = 0; i < swap.length; i++) {
+            var el = swap[i];
+            if (el.classList.contains('price-equiv')) {
+              el.innerHTML = el.getAttribute('data-' + cycle);
+            } else {
+              el.textContent = el.getAttribute('data-' + cycle);
+            }
+          }
+
+          var buttons = document.querySelectorAll('.btn-assinar');
+          for (var j = 0; j < buttons.length; j++) {
+            buttons[j].setAttribute('href', buttons[j].getAttribute('data-checkout-' + cycle));
+          }
+        }
+
+        btnMensal.addEventListener('click', function () { setCycle('mensal'); });
+        btnAnual.addEventListener('click', function () { setCycle('anual'); });
+        setCycle('mensal');
+      })();
+    </script>
+  </body>
+</html>
