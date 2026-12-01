@@ -1,0 +1,315 @@
+/* ============================================================
+   Click4Tudo Fichas Tecnicas Profissionais — camada PREMIUM (v1.9)
+   Arquivo SOMENTE do produto PRO: o script de build o copia para os
+   assets do APK e injeta o <link> no index.html. O app basico nunca
+   recebe este arquivo. Todas as regras vivem sob html.pro-premium
+   (classe aplicada pelo pro-premium.js, tambem so do PRO).
+
+   Direcao de design (aprovada pelo Logan): base luxo marinho+dourado
+   (identidade Click4Tudo) com cor como tempero — 90% sobriedade,
+   10% cor com proposito (categorias, graficos, alertas).
+   Performance: backdrop-filter so onde ja existia (header e barra
+   inferior); sombras estaticas; transicoes curtas em transform/opacity.
+   ============================================================ */
+
+/* ---------- Fontes embutidas (offline) ---------- */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./fonts/playfair-display-latin-600-normal.woff2') format('woff2');
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./fonts/playfair-display-latin-700-normal.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('./fonts/playfair-display-latin-600-italic.woff2') format('woff2');
+  font-weight: 600; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('./fonts/inter-latin-400-normal.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('./fonts/inter-latin-500-normal.woff2') format('woff2');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('./fonts/inter-latin-600-normal.woff2') format('woff2');
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('./fonts/inter-latin-700-normal.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/jetbrains-mono-latin-600-normal.woff2') format('woff2');
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+
+/* ---------- Tokens premium ---------- */
+html.pro-premium {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --pro-gold: #E8B33C;
+  --pro-gold-light: #F3C85A;
+  --pro-gold-champagne: #EBCB7A;
+  --pro-navy-deep: #020C1D;
+  --pro-card-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.35),
+    0 10px 28px -10px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --pro-card-shadow-lg:
+    0 2px 4px rgba(0, 0, 0, 0.4),
+    0 22px 44px -16px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+/* Fundo marinho mais rico: profundidade + aura dourada discreta no topo */
+html.pro-premium body {
+  background:
+    radial-gradient(120% 42% at 50% -6%, rgba(232, 179, 60, 0.13) 0%, rgba(232, 179, 60, 0) 55%),
+    linear-gradient(168deg, #020C1D 0%, #04122B 46%, #081E42 100%);
+  background-attachment: fixed;
+}
+
+/* ---------- Tipografia ---------- */
+html.pro-premium .font-display {
+  letter-spacing: 0.012em;
+  font-optical-sizing: auto;
+}
+html.pro-premium header .font-display {
+  background: linear-gradient(175deg, #F6D47C 0%, #E8B33C 58%, #C9962A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+/* Titulo da ficha: filete dourado editorial sob o nome da receita */
+html.pro-premium main header h1.font-display::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pro-gold) 0%, rgba(232, 179, 60, 0) 100%);
+}
+
+/* ---------- Iconografia: traco fino e uniforme (Lucide) ---------- */
+html.pro-premium svg.lucide {
+  stroke-width: 1.65;
+}
+
+/* ---------- Cartoes: sombra em camadas + luz no topo ---------- */
+html.pro-premium [class*='rounded-3xl'] {
+  box-shadow: var(--pro-card-shadow-lg);
+}
+html.pro-premium [class*='rounded-2xl'] {
+  box-shadow: var(--pro-card-shadow);
+}
+/* Moldura dourada discreta na foto-hero da ficha */
+html.pro-premium main > div [class*='rounded-3xl'][class*='overflow-hidden'] {
+  box-shadow:
+    0 0 0 1px rgba(232, 179, 60, 0.28),
+    0 24px 48px -18px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- Botoes: brilho dourado + resposta ao toque ---------- */
+html.pro-premium button {
+  transition:
+    transform 0.16s ease,
+    filter 0.16s ease,
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+html.pro-premium button:active {
+  transform: scale(0.975);
+}
+html.pro-premium button:disabled:active {
+  transform: none;
+}
+html.pro-premium [class*='from-[#F0C25B]'] {
+  background-image: linear-gradient(180deg, #F7D478 0%, #EFC253 45%, #DEA92F 100%);
+  box-shadow:
+    0 10px 22px -8px rgba(232, 179, 60, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(122, 74, 0, 0.35);
+}
+html.pro-premium [class*='bg-[#E8B33C]'][class*='rounded'] {
+  box-shadow:
+    0 8px 20px -8px rgba(232, 179, 60, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* ---------- Campos: foco com halo dourado ---------- */
+html.pro-premium input,
+html.pro-premium select,
+html.pro-premium textarea {
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+html.pro-premium input:focus,
+html.pro-premium select:focus,
+html.pro-premium textarea:focus {
+  box-shadow: 0 0 0 3px rgba(232, 179, 60, 0.22);
+}
+
+/* ---------- Header e navegacao: vidro fosco (so onde ja havia) ---------- */
+html.pro-premium header {
+  background: linear-gradient(100deg, rgba(2, 12, 29, 0.92) 0%, rgba(10, 30, 62, 0.88) 52%, rgba(2, 12, 29, 0.92) 100%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+}
+html.pro-premium nav[aria-label='Menu inferior'] {
+  background: rgba(2, 11, 25, 0.85);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: 0 -12px 32px -12px rgba(0, 0, 0, 0.65);
+}
+/* Indicador dourado da aba ativa na barra inferior */
+html.pro-premium nav[aria-label='Menu inferior'] button[class*='text-[#E8B33C]']::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 26px;
+  height: 3px;
+  border-radius: 0 0 999px 999px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, rgba(232, 179, 60, 0), var(--pro-gold), rgba(232, 179, 60, 0));
+}
+
+/* ---------- Movimento: entrada suave das telas e dos overlays ---------- */
+/* SOMENTE opacidade, sem transform: um ancestral com transform vira
+   bloco contenedor dos overlays position:fixed (scanner, foto da
+   etiqueta) e os desloca para fora da tela — defeito real capturado
+   na comparacao de telas da v1.9 e corrigido aqui. */
+@keyframes proViewIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes proFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+html.pro-premium main > * {
+  animation: proViewIn 0.3s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}
+html.pro-premium [class*='fixed'][class*='inset-0'] {
+  animation: proFadeIn 0.22s ease both;
+}
+
+/* ---------- Categorias: ponto de cor com proposito nos chips ---------- */
+html.pro-premium main [class*='no-scrollbar'] > button {
+  position: relative;
+}
+html.pro-premium main [class*='no-scrollbar'] > button::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 7px;
+  border-radius: 999px;
+  vertical-align: 2px;
+  background: var(--pro-gold);
+}
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 2)::before { background: #38BDF8; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 3)::before { background: #34D399; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 4)::before { background: #FB7185; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 5)::before { background: #A78BFA; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 6)::before { background: #2DD4BF; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n)::before { background: #F472B6; }
+html.pro-premium main [class*='no-scrollbar'] > button:nth-child(7n + 1)::before { background: #FBBF24; }
+/* Chip ativo (dourado): ponto escuro para contraste */
+html.pro-premium main [class*='no-scrollbar'] > button[class*='from-[#F0C25B]']::before {
+  background: #020F22;
+}
+
+/* ---------- Barra de rolagem discreta ---------- */
+html.pro-premium ::-webkit-scrollbar { width: 9px; height: 9px; }
+html.pro-premium ::-webkit-scrollbar-thumb {
+  background: rgba(232, 179, 60, 0.35);
+  border-radius: 999px;
+  border: 2px solid rgba(2, 12, 29, 0.6);
+}
+html.pro-premium ::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- Splash de abertura (injetado pelo pro-premium.js) ---------- */
+#pro-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  pointer-events: none;
+  background:
+    radial-gradient(90% 40% at 50% 0%, rgba(232, 179, 60, 0.16) 0%, rgba(232, 179, 60, 0) 60%),
+    linear-gradient(168deg, #020C1D 0%, #04122B 55%, #081E42 100%);
+  transition: opacity 0.45s ease;
+}
+#pro-splash.pro-splash-out { opacity: 0; }
+#pro-splash img {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  box-shadow:
+    0 0 0 1px rgba(232, 179, 60, 0.6),
+    0 0 44px rgba(232, 179, 60, 0.35),
+    0 18px 36px rgba(0, 0, 0, 0.55);
+  animation: proSplashIn 0.55s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}
+#pro-splash .pro-splash-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  font-size: 30px;
+  letter-spacing: 0.02em;
+  background: linear-gradient(175deg, #F6D47C 0%, #E8B33C 58%, #C9962A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: proFadeIn 0.6s ease 0.1s both;
+}
+#pro-splash .pro-splash-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(235, 203, 122, 0.85);
+  animation: proFadeIn 0.6s ease 0.18s both;
+}
+#pro-splash .pro-splash-line {
+  width: 64px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(232, 179, 60, 0), var(--pro-gold, #E8B33C), rgba(232, 179, 60, 0));
+  transform-origin: center;
+  animation: proSplashLine 0.7s cubic-bezier(0.22, 0.8, 0.3, 1) 0.15s both;
+}
+@keyframes proSplashIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes proSplashLine {
+  from { opacity: 0; transform: scaleX(0.2); }
+  to { opacity: 1; transform: scaleX(1); }
+}
