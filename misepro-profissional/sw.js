@@ -1,4 +1,4 @@
-const CACHE_NAME = 'misepro-profissional-v1';
+const CACHE_NAME = 'misepro-profissional-v128';
 
 const APP_SHELL_URLS = [
   './',
