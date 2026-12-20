@@ -1,0 +1,2650 @@
+{
+ "versao": 2,
+ "geradoEm": "2026-12-20T07:03:02+00:00",
+ "fontes": [
+  "Zaffari",
+  "Bistek"
+ ],
+ "insumos": {
+  "farinha de trigo": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Farinha de Trigo Garota 1kg",
+    "packagePrice": "3,29",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "4,39",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Farinha de Trigo Garota 1kg",
+     "packagePrice": "3,29",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "4,39",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Farinha Trigo Rosesol 1kg",
+     "packagePrice": "3,49",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 14,
+     "mediana": "5,24",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "acucar": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Açúcar Refinado Alto Alegre 1kg",
+    "packagePrice": "3,90",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 4,
+    "mediana": "4,11",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Açúcar Refinado Caravelas 1kg",
+     "packagePrice": "3,99",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "6,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Açúcar Refinado Alto Alegre 1kg",
+     "packagePrice": "3,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "4,11",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "acucar cristal": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Açúcar Cristal Colombo 5kg",
+    "packagePrice": "3,89",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 7,
+    "mediana": "4,19",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Açúcar Cristal Colombo 5kg",
+     "packagePrice": "3,89",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "4,19",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Acucar Cristal Colombo 5kg",
+     "packagePrice": "4,08",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "7,82",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "acucar mascavo": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Açúcar Mascavo Orgânico Saúde da Terra 400g",
+    "packagePrice": "24,95",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "41,60",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Açúcar Mascavo Orgânico Saúde da Terra 400g",
+     "packagePrice": "24,95",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "41,60",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Paçoca Dacolonia 210g Açucar Mascavo",
+     "packagePrice": "53,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "35,69",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "acucar de confeiteiro": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Açúcar Confeiteiro Glaçúcar 500g",
+    "packagePrice": "7,18",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "7,18",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Açúcar de Confeiteiro Glaçúcar União 500g",
+     "packagePrice": "7,98",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "7,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Açúcar Confeiteiro Glaçúcar 500g",
+     "packagePrice": "7,18",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "7,18",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "manteiga": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Manteiga Tonadita Arget 200g C/Sal Table",
+    "packagePrice": "56,50",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 20,
+    "mediana": "68,08",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Manteiga Extra com Sal Elegê 200g",
+     "packagePrice": "56,95",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "73,22",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Manteiga Tonadita Arget 200g C/Sal Table",
+     "packagePrice": "56,50",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "68,08",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "margarina": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Margarina Cremosa com Creme de Leite com Sal Claybom 500g",
+    "packagePrice": "13,98",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "17,98",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Margarina Cremosa com Creme de Leite com Sal Claybom 500g",
+     "packagePrice": "13,98",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "17,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Margarina Claybom 500g S/Sal",
+     "packagePrice": "14,98",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 11,
+     "mediana": "19,50",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "leite integral": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Leite Longa Vida Parmalat Integral 1l",
+    "packagePrice": "4,81",
+    "packageSize": "1000",
+    "packageUnit": "ml",
+    "amostras": 12,
+    "mediana": "7,13",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Bistek",
+     "produto": "Leite Longa Vida Parmalat Integral 1l",
+     "packagePrice": "4,81",
+     "packageSize": "1000",
+     "packageUnit": "ml",
+     "amostras": 12,
+     "mediana": "7,13",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "leite condensado": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Leite Condensado Semidesnatado Parmalat 395g",
+    "packagePrice": "12,61",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 10,
+    "mediana": "22,63",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Leite Condensado Semidesnatado Parmalat 395g",
+     "packagePrice": "12,61",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "22,63",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Leite Condensado Semidesnatado Moça 395g",
+     "packagePrice": "24,73",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 18,
+     "mediana": "46,23",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "creme de leite": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Creme De Leite Uht Leitíssimo 20% De Gordura 200g",
+    "packagePrice": "2,87",
+    "packageSize": "200",
+    "packageUnit": "g",
+    "amostras": 7,
+    "mediana": "4,73",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Creme de Leite CCGL Caixa 200g",
+     "packagePrice": "3,29",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "3,74",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Creme De Leite Uht Leitíssimo 20% De Gordura 200g",
+     "packagePrice": "2,87",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "4,73",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "ovos": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Ovos Brancos Extra Naturovos 20 unidades",
+    "packagePrice": "10,90",
+    "packageSize": "1100",
+    "packageUnit": "g",
+    "amostras": 18,
+    "mediana": "19,90",
+    "atualizadoEm": "2026-12-20T06:55:47+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Ovos Brancos Extra Naturovos 20 unidades",
+     "packagePrice": "10,90",
+     "packageSize": "1100",
+     "packageUnit": "g",
+     "amostras": 18,
+     "mediana": "19,90",
+     "atualizadoEm": "2026-12-20T06:55:47+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Ovos Branco Bandeja Com 30 Unidades",
+     "packagePrice": "13,73",
+     "packageSize": "1100",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "19,38",
+     "atualizadoEm": "2026-12-20T06:55:47+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T06:55:47+00:00"
+  },
+  "chocolate em po 50%": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Chocolate em Pó Qualicau 50% Cacau 200g",
+    "packagePrice": "87,40",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "135,95",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Chocolate em Pó Qualicau 50% Cacau 200g",
+     "packagePrice": "87,40",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "135,95",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "cacau em po": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Cacau Pó Guimarães 200g 100%",
+    "packagePrice": "92,65",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "125,83",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Achocolatado em Pó Nescau 30% Extra Cacau Nestlé 180g",
+     "packagePrice": "132,72",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "132,72",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Cacau Pó Guimarães 200g 100%",
+     "packagePrice": "92,65",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "125,83",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "fermento biologico seco": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Fermento Dr. Oetker Biológico 10g Instantâneo",
+    "packagePrice": "90,00",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "118,00",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Fermento Biológico Seco Instantâneo Dr.Oetker 10g",
+     "packagePrice": "99,00",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "106,75",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Fermento Dr. Oetker Biológico 10g Instantâneo",
+     "packagePrice": "90,00",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "118,00",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "fermento quimico em po": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Fermento Dr. Oetker 100g Em Po Quimico",
+    "packagePrice": "4,62",
+    "packageSize": "100",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "5,08",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Fermento Químico em Pó Dr.Oetker 100g",
+     "packagePrice": "5,38",
+     "packageSize": "100",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "5,79",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Fermento Dr. Oetker 100g Em Po Quimico",
+     "packagePrice": "4,62",
+     "packageSize": "100",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "5,08",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "oleo": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Óleo Soja Coamo 900ml Pet",
+    "packagePrice": "8,00",
+    "packageSize": "900",
+    "packageUnit": "ml",
+    "amostras": 2,
+    "mediana": "8,11",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Óleo de Soja Orgânico Dourar 900ml",
+     "packagePrice": "14,90",
+     "packageSize": "900",
+     "packageUnit": "ml",
+     "amostras": 6,
+     "mediana": "20,93",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Óleo Soja Coamo 900ml Pet",
+     "packagePrice": "8,00",
+     "packageSize": "900",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "8,11",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "azeite": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Azeite de Oliva Português Andorinha Tipo Único 500ml",
+    "packagePrice": "19,90",
+    "packageSize": "500",
+    "packageUnit": "ml",
+    "amostras": 19,
+    "mediana": "36,70",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Azeite de Oliva Português Andorinha Tipo Único 500ml",
+     "packagePrice": "19,90",
+     "packageSize": "500",
+     "packageUnit": "ml",
+     "amostras": 19,
+     "mediana": "36,70",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Azeite Oliva Alma Lusa 500ml Extra Virgem",
+     "packagePrice": "21,13",
+     "packageSize": "500",
+     "packageUnit": "ml",
+     "amostras": 20,
+     "mediana": "37,59",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "sal": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Sal Refinado Zizo 1kg",
+    "packagePrice": "1,84",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "3,59",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Sal Refinado Extra Iodado Saleiro Cisne 500g",
+     "packagePrice": "29,58",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "35,77",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Sal Refinado Zizo 1kg",
+     "packagePrice": "1,84",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "3,59",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "arroz": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Arroz Branco Blue Ville 1kg",
+    "packagePrice": "19,45",
+    "packageSize": "5000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "22,95",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Arroz Branco Blue Ville 1kg",
+     "packagePrice": "19,45",
+     "packageSize": "5000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "22,95",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Arroz Rampinelli Branco Tipo 1 1kg",
+     "packagePrice": "20,55",
+     "packageSize": "5000",
+     "packageUnit": "g",
+     "amostras": 11,
+     "mediana": "27,28",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "feijao preto": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Feijao Preto Bom Partido 1kg",
+    "packagePrice": "6,68",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 7,
+    "mediana": "9,57",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Feijão-preto Caldo Bom 1kg",
+     "packagePrice": "7,98",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "8,88",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Feijao Preto Bom Partido 1kg",
+     "packagePrice": "6,68",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "9,57",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "cafe soluvel": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Café Solúvel Em Pó Cremoso Melitta Lata 150g",
+    "packagePrice": "27,45",
+    "packageSize": "200",
+    "packageUnit": "g",
+    "amostras": 12,
+    "mediana": "34,08",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Café Solúvel em Pó Tradicional Iguaçu 200g Embalagem Promocional",
+     "packagePrice": "29,95",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 17,
+     "mediana": "37,38",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Café Solúvel Em Pó Cremoso Melitta Lata 150g",
+     "packagePrice": "27,45",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 12,
+     "mediana": "34,08",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "queijo mucarela": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Queijo Mussarela Fatiado Tirolez 300g",
+    "packagePrice": "46,60",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 19,
+    "mediana": "61,63",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Queijo Mussarela Fatiado Tirolez 300g",
+     "packagePrice": "46,60",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 19,
+     "mediana": "61,63",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Queijo Mussarela Lac Lelo 300g Fatiado",
+     "packagePrice": "54,83",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 14,
+     "mediana": "78,77",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "presunto cozido": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Presunto Cozido Fatiado Sem Capa de Gordura Pamplona 400g",
+    "packagePrice": "33,40",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 6,
+    "mediana": "50,96",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Presunto Cozido Fatiado Seara",
+     "packagePrice": "39,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "54,47",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Presunto Cozido Fatiado Sem Capa de Gordura Pamplona 400g",
+     "packagePrice": "33,40",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "50,96",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "peito de frango": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Peito de Frango Congelado",
+    "packagePrice": "12,90",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 14,
+    "mediana": "24,40",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Peito de Frango Congelado",
+     "packagePrice": "12,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 14,
+     "mediana": "24,40",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "File Peito Frango Sadia 700g Facil",
+     "packagePrice": "38,21",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 9,
+     "mediana": "57,14",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "carne moida": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Patinho Bovino Pedaço Resfriado a Vácuo",
+    "packagePrice": "52,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 7,
+    "mediana": "67,90",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Patinho Bovino Pedaço Resfriado a Vácuo",
+     "packagePrice": "52,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "67,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "leite em po": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Leite em Pó Integral CCGL 400g",
+    "packagePrice": "16,98",
+    "packageSize": "400",
+    "packageUnit": "g",
+    "amostras": 8,
+    "mediana": "28,08",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Leite em Pó Integral CCGL 400g",
+     "packagePrice": "16,98",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "28,08",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Leite Em Pó Integral Instantâneo Aurora 400g",
+     "packagePrice": "18,01",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "21,67",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "amido de milho": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Amido de Milho Fritz & Frida 500g",
+    "packagePrice": "18,96",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "37,58",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Amido de Milho Fritz & Frida 500g",
+     "packagePrice": "18,96",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "37,58",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Amido Milho Apti 500g",
+     "packagePrice": "19,54",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "30,14",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "farinha de rosca": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Farinha De Rosca 400g",
+    "packagePrice": "9,00",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "9,26",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Farinha de Rosca Orquídea 500g",
+     "packagePrice": "9,79",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "9,79",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Farinha De Rosca 400g",
+     "packagePrice": "9,00",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "9,26",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "coco ralado": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Coco Ralado Úmido e Adoçado Adel Coco 100g",
+    "packagePrice": "4,49",
+    "packageSize": "100",
+    "packageUnit": "g",
+    "amostras": 8,
+    "mediana": "6,48",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Coco Ralado Úmido e Adoçado Adel Coco 100g",
+     "packagePrice": "4,49",
+     "packageSize": "100",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "6,48",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Coco Ralado Mais Coco 100g Úmido",
+     "packagePrice": "6,66",
+     "packageSize": "100",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "10,03",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "leite de coco": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Leite de Coco Tradicional Tutti Giorni Garrafa 500ml",
+    "packagePrice": "5,79",
+    "packageSize": "200",
+    "packageUnit": "ml",
+    "amostras": 11,
+    "mediana": "7,98",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Leite de Coco Tradicional Tutti Giorni Garrafa 500ml",
+     "packagePrice": "5,79",
+     "packageSize": "200",
+     "packageUnit": "ml",
+     "amostras": 11,
+     "mediana": "7,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Leite Coco Mais Coco 500ml Vidro",
+     "packagePrice": "6,17",
+     "packageSize": "200",
+     "packageUnit": "ml",
+     "amostras": 5,
+     "mediana": "8,21",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "chocolate meio amargo": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Pavê Chocolate Meio Amargo Resfriado Zaffari",
+    "packagePrice": "66,90",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "119,87",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Pavê Chocolate Meio Amargo Resfriado Zaffari",
+     "packagePrice": "66,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "119,87",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Chocolate Meio Amargo Garoto 80g",
+     "packagePrice": "83,50",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 9,
+     "mediana": "99,24",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "cobertura ao leite": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Chocolate Mavalério Premium Meio Amargo Cobertura 1,01kg",
+    "packagePrice": "34,55",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "65,66",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Chocolate Mavalério Premium Meio Amargo Cobertura 1,01kg",
+     "packagePrice": "34,55",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "65,66",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Cobertura Dr.Oetker 350g Chocolate Branco Moeda",
+     "packagePrice": "67,66",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 17,
+     "mediana": "128,50",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "granulado": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Confeito Chocolate Granulado Bravine 100g",
+    "packagePrice": "34,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "44,00",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Confeito Chocolate Granulado Bravine 100g",
+     "packagePrice": "34,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "44,00",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Confeito Dori 120g Granulado Chocolate",
+     "packagePrice": "42,83",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "42,83",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "castanha de caju": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Castanha De Caju Granulada 150g.",
+    "packagePrice": "68,60",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 9,
+    "mediana": "90,71",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Manteiga de Castanha-de-Caju Vida Veg Pote 200g",
+     "packagePrice": "84,50",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 15,
+     "mediana": "139,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Castanha De Caju Granulada 150g.",
+     "packagePrice": "68,60",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 9,
+     "mediana": "90,71",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "amendoim": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Amendoim Torrado e Salgado DaColônia 320g",
+    "packagePrice": "34,06",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 10,
+    "mediana": "40,59",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Amendoim Torrado e Salgado DaColônia 320g",
+     "packagePrice": "34,06",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "40,59",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Cuscuz Torrado Fernandes Com Amendoim Sem Gluten Sem Lactose 200g",
+     "packagePrice": "46,30",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "46,30",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "nozes": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Nozes Chilenas com Casca Mercatto",
+    "packagePrice": "59,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "94,40",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Nozes Chilenas com Casca Mercatto",
+     "packagePrice": "59,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "94,40",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "uva-passa": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Uva-passa Preta sem Semente Mercatto",
+    "packagePrice": "39,90",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "68,00",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Uva-passa Preta sem Semente Mercatto",
+     "packagePrice": "39,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "68,00",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Uva Passa Escura Feliz 100g",
+     "packagePrice": "40,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "77,20",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "frutas cristalizadas": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Frutas Cristalizadas em Cubos Alibec 250g",
+    "packagePrice": "27,92",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 8,
+    "mediana": "47,36",
+    "atualizadoEm": "2026-12-20T06:55:47+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Frutas Cristalizadas em Cubos Alibec 250g",
+     "packagePrice": "27,92",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "47,36",
+     "atualizadoEm": "2026-12-20T06:55:47+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Frutas Cristalizadas Em Cubos 200g",
+     "packagePrice": "30,85",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "52,71",
+     "atualizadoEm": "2026-12-20T06:55:47+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T06:55:47+00:00"
+  },
+  "mel": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Mel Apiário Padre Assis 500g",
+    "packagePrice": "26,89",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 4,
+    "mediana": "36,22",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Mel Apiário Padre Assis 500g",
+     "packagePrice": "26,89",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "36,22",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Mel Pro-Apis 500g Eucalipto Pote",
+     "packagePrice": "33,98",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "33,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "baunilha": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Essência Arcolor Baunilha 30ml",
+    "packagePrice": "5,65",
+    "packageSize": "30",
+    "packageUnit": "ml",
+    "amostras": 2,
+    "mediana": "5,65",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Essência de Baunilha Dr.Oetker 30ml",
+     "packagePrice": "12,48",
+     "packageSize": "30",
+     "packageUnit": "ml",
+     "amostras": 1,
+     "mediana": "12,48",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Essência Arcolor Baunilha 30ml",
+     "packagePrice": "5,65",
+     "packageSize": "30",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "5,65",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "canela em po": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Canela Em Pó Kitano 50g",
+    "packagePrice": "174,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "205,80",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Canela em Pó Kitano 50g",
+     "packagePrice": "179,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "339,60",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Canela Em Pó Kitano 50g",
+     "packagePrice": "174,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "205,80",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "gelatina em po": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Gelatina sem Sabor em Pó Incolores Dr.Oetker 24g",
+    "packagePrice": "10,29",
+    "packageSize": "24",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "12,28",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Gelatina sem Sabor em Pó Incolores Dr.Oetker 24g",
+     "packagePrice": "10,29",
+     "packageSize": "24",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "12,28",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Gelatina Em Pó Royal Sem Sabor Incolor 24g",
+     "packagePrice": "13,38",
+     "packageSize": "24",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "13,38",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "requeijao cremoso": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Requeijão Cremoso Tradicional Vigor 400g",
+    "packagePrice": "6,89",
+    "packageSize": "200",
+    "packageUnit": "g",
+    "amostras": 13,
+    "mediana": "11,85",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Requeijão Cremoso Tradicional Vigor 400g",
+     "packagePrice": "6,89",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 13,
+     "mediana": "11,85",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Requeijão Cremoso Tradicional Vigor Copo 200g",
+     "packagePrice": "8,72",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 11,
+     "mediana": "10,29",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "cream cheese": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Cream Cheese Président 150g",
+    "packagePrice": "9,90",
+    "packageSize": "150",
+    "packageUnit": "g",
+    "amostras": 8,
+    "mediana": "11,94",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Cream Cheese Président 150g",
+     "packagePrice": "9,90",
+     "packageSize": "150",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "11,94",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Cream Cheese Polenghi 150g Tradicional",
+     "packagePrice": "10,27",
+     "packageSize": "150",
+     "packageUnit": "g",
+     "amostras": 12,
+     "mediana": "12,34",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "iogurte natural": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Iogurte Holandês Natural Integral 1l",
+    "packagePrice": "7,71",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 20,
+    "mediana": "12,65",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Iogurte Natural Integral Original Batavo 1,15kg",
+     "packagePrice": "8,69",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 11,
+     "mediana": "12,41",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Iogurte Holandês Natural Integral 1l",
+     "packagePrice": "7,71",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "12,65",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "chantilly": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Chantilly Spray Président 250g",
+    "packagePrice": "131,20",
+    "packageSize": "1000",
+    "packageUnit": "ml",
+    "amostras": 2,
+    "mediana": "139,00",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Chantilly Spray Président 250g",
+     "packagePrice": "131,20",
+     "packageSize": "1000",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "139,00",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Creme Chantilly President 250g Spray",
+     "packagePrice": "148,20",
+     "packageSize": "1000",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "164,72",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "doce de leite": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Doce de Leite Tirol 350g",
+    "packagePrice": "11,99",
+    "packageSize": "400",
+    "packageUnit": "g",
+    "amostras": 11,
+    "mediana": "22,64",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Doce de Leite Tirol 350g",
+     "packagePrice": "11,99",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 11,
+     "mediana": "22,64",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Doce De Leite Reserva Minas Vidro 650g",
+     "packagePrice": "17,74",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 10,
+     "mediana": "26,30",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "goiabada": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Goiabada Ralston 500g",
+    "packagePrice": "35,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "35,80",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Goiabada Ralston 500g",
+     "packagePrice": "35,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "35,80",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "banana prata": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Banana Caturra Embalagem 1.15kg Aprox. 9 Unid.",
+    "packagePrice": "6,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "12,43",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Banana Prata Orgânica Naturale 800g",
+     "packagePrice": "9,99",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "15,64",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Banana Caturra Embalagem 1.15kg Aprox. 9 Unid.",
+     "packagePrice": "6,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "12,43",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "maca": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Maçã Turma da Mônica Fischer 1kg",
+    "packagePrice": "8,99",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 4,
+    "mediana": "10,98",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Maçã Turma da Mônica Fischer 1kg",
+     "packagePrice": "8,99",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "10,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Maçã Gala Embalagem 500g",
+     "packagePrice": "14,40",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "14,80",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "limao taiti": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Limão Taiti 1kg",
+    "packagePrice": "7,90",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "7,90",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Limão Taiti 1kg",
+     "packagePrice": "7,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "7,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "laranja": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Laranja Pera Embalagem 500g Aprox. 3 Unid.",
+    "packagePrice": "6,78",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "6,78",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Laranja Navelina 2kg",
+     "packagePrice": "7,45",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "9,95",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Laranja Pera Embalagem 500g Aprox. 3 Unid.",
+     "packagePrice": "6,78",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "6,78",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "batata": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Batata Branca Embalagem com 1kg",
+    "packagePrice": "4,99",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 4,
+    "mediana": "9,49",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Batata Branca Embalagem com 1kg",
+     "packagePrice": "4,99",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "9,49",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Batata Econômica 1 Kg Pct",
+     "packagePrice": "5,14",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "6,17",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "cebola": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Cebola Mini Embalagem 1kg",
+    "packagePrice": "10,80",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "10,80",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Cebola Mini para Conserva Embalagem com 1kg",
+     "packagePrice": "11,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "18,76",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Cebola Mini Embalagem 1kg",
+     "packagePrice": "10,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "10,80",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "milho verde": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Milho Verde Bonare 170g",
+    "packagePrice": "2,99",
+    "packageSize": "170",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "3,09",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Milho Verde Bonare 170g",
+     "packagePrice": "2,99",
+     "packageSize": "170",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "3,09",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Milho Verde Oderich 200g",
+     "packagePrice": "3,49",
+     "packageSize": "170",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "3,49",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "ervilha congelada": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Ervilha Bonare 170g",
+    "packagePrice": "3,51",
+    "packageSize": "200",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "4,49",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Ervilha Bonare 170g",
+     "packagePrice": "3,51",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "4,49",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Ervilha Oderich 200g",
+     "packagePrice": "3,90",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "3,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "atum": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Atum Ralado em Óleo Comestível Fantasia di Mare 170g",
+    "packagePrice": "7,98",
+    "packageSize": "170",
+    "packageUnit": "g",
+    "amostras": 6,
+    "mediana": "14,48",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Atum Ralado em Óleo Comestível Fantasia di Mare 170g",
+     "packagePrice": "7,98",
+     "packageSize": "170",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "14,48",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Atum Ralado Ao Molho De Tomate Gomes Da Costa Lata 140g",
+     "packagePrice": "12,49",
+     "packageSize": "170",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "13,46",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "sardinha": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Sardinha Com Molho De Tomate 88 Lata 75g",
+    "packagePrice": "15,43",
+    "packageSize": "125",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "17,15",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Bistek",
+     "produto": "Sardinha Com Molho De Tomate 88 Lata 75g",
+     "packagePrice": "15,43",
+     "packageSize": "125",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "17,15",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "vinagre": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Vinagre de Álcool Winna 750ml",
+    "packagePrice": "1,53",
+    "packageSize": "500",
+    "packageUnit": "ml",
+    "amostras": 2,
+    "mediana": "1,63",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Vinagre de Álcool Winna 750ml",
+     "packagePrice": "1,53",
+     "packageSize": "500",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "1,63",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Vinagre Alcool Castelo 750ml",
+     "packagePrice": "2,26",
+     "packageSize": "500",
+     "packageUnit": "ml",
+     "amostras": 2,
+     "mediana": "3,19",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "molho de tomate": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Molho De Tomate Fugini 300g Tradicional",
+    "packagePrice": "2,79",
+    "packageSize": "340",
+    "packageUnit": "g",
+    "amostras": 20,
+    "mediana": "5,18",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Molho de Tomate Genova Cirio 340g",
+     "packagePrice": "14,98",
+     "packageSize": "340",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "18,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Molho De Tomate Fugini 300g Tradicional",
+     "packagePrice": "2,79",
+     "packageSize": "340",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "5,18",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "maionese": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Maionese Tradicional Salada 500g",
+    "packagePrice": "6,99",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 4,
+    "mediana": "9,94",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Maionese Tradicional Salada 500g",
+     "packagePrice": "6,99",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "9,94",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Maionese Salada 500g Sache",
+     "packagePrice": "7,69",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "9,36",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "ketchup": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Ketchup Picante Oderich 400g",
+    "packagePrice": "6,99",
+    "packageSize": "400",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "6,99",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Ketchup Picante Oderich 400g",
+     "packagePrice": "6,99",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "6,99",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Ketchup Oderich 400g Tradicional",
+     "packagePrice": "8,74",
+     "packageSize": "400",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "8,74",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "mostarda": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Mostarda Extra Forte Rib's 200g",
+    "packagePrice": "6,99",
+    "packageSize": "200",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "9,74",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Mostarda Extra Forte Rib's 200g",
+     "packagePrice": "6,99",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "9,74",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Mostarda Hemmer 200g Amarela",
+     "packagePrice": "9,76",
+     "packageSize": "200",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "9,76",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "bacon": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Bacon Fatiado Ruppenthal 250g",
+    "packagePrice": "98,00",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "99,92",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Bacon Fatiado Ruppenthal 250g",
+     "packagePrice": "98,00",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "99,92",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Bacon Calemba Fatiado 200g",
+     "packagePrice": "105,40",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "105,40",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "linguica calabresa": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Linguiça Calabresa Defumada Pamplona 400g",
+    "packagePrice": "33,40",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 8,
+    "mediana": "41,52",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Linguiça tipo Calabresa Majestade",
+     "packagePrice": "34,90",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 17,
+     "mediana": "49,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Linguiça Calabresa Defumada Pamplona 400g",
+     "packagePrice": "33,40",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 8,
+     "mediana": "41,52",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "salsichao": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Salsicha Hot Dog LeBon 450g",
+    "packagePrice": "26,44",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 7,
+    "mediana": "27,96",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Salsicha Hot Dog LeBon 450g",
+     "packagePrice": "26,44",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 7,
+     "mediana": "27,96",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Salsicha Hot Dog Seara 500g",
+     "packagePrice": "26,72",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "28,78",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "acucar demerara": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Acucar Demerara Caravelas 1kg Natural",
+    "packagePrice": "5,14",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "7,82",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Açúcar Demerara Natural Caravelas 1kg",
+     "packagePrice": "5,49",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "7,49",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Acucar Demerara Caravelas 1kg Natural",
+     "packagePrice": "5,14",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "7,82",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "farinha de trigo integral": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Farinha de Trigo Integral Panfácil 1kg",
+    "packagePrice": "4,69",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "6,79",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Farinha de Trigo Integral Panfácil 1kg",
+     "packagePrice": "4,69",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "6,79",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Farinha Trigo Nordeste 1kg Integral",
+     "packagePrice": "5,45",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "5,55",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "farelo de aveia": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Aveia Magrinha 500g Flocos Finos",
+    "packagePrice": "10,27",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 14,
+    "mediana": "17,85",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Aveia em Flocos Finos Tutti Giorni 450g",
+     "packagePrice": "11,00",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 14,
+     "mediana": "17,08",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Aveia Magrinha 500g Flocos Finos",
+     "packagePrice": "10,27",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 14,
+     "mediana": "17,85",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "fuba": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Fubá de Milho Orgânico Ecobio 400g",
+    "packagePrice": "8,24",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 2,
+    "mediana": "13,34",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Fubá de Milho Orgânico Ecobio 400g",
+     "packagePrice": "8,24",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "13,34",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "polvilho azedo": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Polvilho Azedo Machado 1kg",
+    "packagePrice": "6,69",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "6,69",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Polvilho Azedo Fritz & Frida 500g",
+     "packagePrice": "9,98",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "9,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Polvilho Azedo Machado 1kg",
+     "packagePrice": "6,69",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "6,69",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "polvilho doce": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Polvilho Doce Fritz & Frida 500g",
+    "packagePrice": "8,59",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "8,59",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Polvilho Doce Fritz & Frida 500g",
+     "packagePrice": "8,59",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "8,59",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Palito Fernandes Polvilho Doce Sem Glúten Sem Lactose 100g",
+     "packagePrice": "38,55",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "38,55",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "goma de tapioca": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Tapioca Goma Pronta Zero Glúten Rocha 1kg",
+    "packagePrice": "5,74",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 3,
+    "mediana": "6,98",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Tapioca Goma Pronta Zero Glúten Rocha 1kg",
+     "packagePrice": "5,74",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 3,
+     "mediana": "6,98",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Tapioca Goma Dinda Hidratada 400g",
+     "packagePrice": "6,16",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 4,
+     "mediana": "6,56",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "pao de forma": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Pão de Forma de Aipim Zaffari 600g",
+    "packagePrice": "7,91",
+    "packageSize": "500",
+    "packageUnit": "g",
+    "amostras": 6,
+    "mediana": "10,41",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Pão de Forma de Aipim Zaffari 600g",
+     "packagePrice": "7,91",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "10,41",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Pao Forma Vital 400g Tradicional S/Lac",
+     "packagePrice": "10,03",
+     "packageSize": "500",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "13,52",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "queijo parmesao": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Queijo Parmesão Ralado Embalagem 180g",
+    "packagePrice": "102,83",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 16,
+    "mediana": "146,30",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Queijo Parmesão Ralado Vigor 100g",
+     "packagePrice": "109,80",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 20,
+     "mediana": "159,70",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Queijo Parmesão Ralado Embalagem 180g",
+     "packagePrice": "102,83",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 16,
+     "mediana": "146,30",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "queijo minas padrao": {
+   "melhor": {
+    "fonte": "Bistek",
+    "produto": "Queijo Minas Padrão Fatiado Président 150g",
+    "packagePrice": "71,87",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 1,
+    "mediana": "71,87",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Queijo Minas Padrão Fatiado Président 150g",
+     "packagePrice": "79,87",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "104,88",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Queijo Minas Padrão Fatiado Président 150g",
+     "packagePrice": "71,87",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 1,
+     "mediana": "71,87",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "nata": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Nata Tirol 300g",
+    "packagePrice": "98,90",
+    "packageSize": "3000",
+    "packageUnit": "g",
+    "amostras": 6,
+    "mediana": "129,90",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Nata Tirol 300g",
+     "packagePrice": "98,90",
+     "packageSize": "3000",
+     "packageUnit": "g",
+     "amostras": 6,
+     "mediana": "129,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    },
+    {
+     "fonte": "Bistek",
+     "produto": "Nata Tirol Pote 300g",
+     "packagePrice": "128,40",
+     "packageSize": "3000",
+     "packageUnit": "g",
+     "amostras": 2,
+     "mediana": "131,00",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  },
+  "ricota": {
+   "melhor": {
+    "fonte": "Zaffari",
+    "produto": "Ricota Fresca Steffenon 250g",
+    "packagePrice": "35,92",
+    "packageSize": "1000",
+    "packageUnit": "g",
+    "amostras": 5,
+    "mediana": "38,90",
+    "atualizadoEm": "2026-12-20T07:03:02+00:00"
+   },
+   "candidatos": [
+    {
+     "fonte": "Zaffari",
+     "produto": "Ricota Fresca Steffenon 250g",
+     "packagePrice": "35,92",
+     "packageSize": "1000",
+     "packageUnit": "g",
+     "amostras": 5,
+     "mediana": "38,90",
+     "atualizadoEm": "2026-12-20T07:03:02+00:00"
+    }
+   ],
+   "atualizadoEm": "2026-12-20T07:03:02+00:00"
+  }
+ }
+}
