@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-28T09:12:56+00:00",
+ "geradoEm": "2026-12-29T09:12:41+00:00",
  "fontes": [
   "Zaffari",
   "Bistek"
@@ -14,8 +14,8 @@
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 12,
-    "mediana": "4,34",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "4,69",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -25,8 +25,8 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 12,
-     "mediana": "4,34",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "4,69",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -36,10 +36,10 @@
      "packageUnit": "g",
      "amostras": 15,
      "mediana": "5,35",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "acucar": {
    "melhor": {
@@ -50,7 +50,7 @@
     "packageUnit": "g",
     "amostras": 4,
     "mediana": "4,11",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -61,7 +61,7 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "6,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -71,10 +71,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "4,11",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "acucar cristal": {
    "melhor": {
@@ -85,7 +85,7 @@
     "packageUnit": "g",
     "amostras": 7,
     "mediana": "4,39",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -96,7 +96,7 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "4,39",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -106,10 +106,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "16,46",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "acucar mascavo": {
    "melhor": {
@@ -120,7 +120,7 @@
     "packageUnit": "g",
     "amostras": 13,
     "mediana": "41,60",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -131,7 +131,7 @@
      "packageUnit": "g",
      "amostras": 13,
      "mediana": "41,60",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -141,35 +141,35 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "53,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "acucar de confeiteiro": {
    "melhor": {
     "fonte": "Zaffari",
     "produto": "Açúcar de Confeiteiro Glaçúcar União 500g",
-    "packagePrice": "7,98",
+    "packagePrice": "8,98",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 1,
-    "mediana": "7,98",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "8,98",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
      "produto": "Açúcar de Confeiteiro Glaçúcar União 500g",
-     "packagePrice": "7,98",
+     "packagePrice": "8,98",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 1,
-     "mediana": "7,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "8,98",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "manteiga": {
    "melhor": {
@@ -179,8 +179,8 @@
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 20,
-    "mediana": "73,22",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "77,20",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -190,8 +190,8 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 20,
-     "mediana": "73,22",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "77,20",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -199,12 +199,12 @@
      "packagePrice": "51,35",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 20,
+     "amostras": 19,
      "mediana": "64,20",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "margarina": {
    "melhor": {
@@ -214,8 +214,8 @@
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 13,
-    "mediana": "17,98",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "18,96",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -225,8 +225,8 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 13,
-     "mediana": "17,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "18,96",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -236,10 +236,10 @@
      "packageUnit": "g",
      "amostras": 11,
      "mediana": "19,50",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "leite integral": {
    "melhor": {
@@ -248,9 +248,9 @@
     "packagePrice": "4,81",
     "packageSize": "1000",
     "packageUnit": "ml",
-    "amostras": 13,
+    "amostras": 14,
     "mediana": "7,18",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -259,82 +259,82 @@
      "packagePrice": "4,81",
      "packageSize": "1000",
      "packageUnit": "ml",
-     "amostras": 13,
+     "amostras": 14,
      "mediana": "7,18",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "leite condensado": {
    "melhor": {
     "fonte": "Zaffari",
-    "produto": "Leite Condensado Semidesnatado Piracanjuba 395g",
-    "packagePrice": "14,66",
+    "produto": "Leite Condensado Semidesnatado CCGL 395g",
+    "packagePrice": "15,14",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 10,
-    "mediana": "22,63",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "21,37",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Leite Condensado Semidesnatado Piracanjuba 395g",
-     "packagePrice": "14,66",
+     "produto": "Leite Condensado Semidesnatado CCGL 395g",
+     "packagePrice": "15,14",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 10,
-     "mediana": "22,63",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "21,37",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Leite Condensado Tirol 395g Tp",
-     "packagePrice": "16,41",
+     "produto": "Leite Condensado Semi Desnatado Moça Caixinha 395g - 10% Grátis",
+     "packagePrice": "22,28",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 15,
-     "mediana": "31,27",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 16,
+     "mediana": "37,48",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "creme de leite": {
    "melhor": {
-    "fonte": "Zaffari",
-    "produto": "Creme de Leite CCGL Caixa 200g",
-    "packagePrice": "2,59",
+    "fonte": "Bistek",
+    "produto": "Creme De Leite Uht Leitíssimo 20% De Gordura 200g",
+    "packagePrice": "2,87",
     "packageSize": "200",
     "packageUnit": "g",
-    "amostras": 10,
-    "mediana": "4,04",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 6,
+    "mediana": "4,68",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
      "produto": "Creme de Leite CCGL Caixa 200g",
-     "packagePrice": "2,59",
+     "packagePrice": "3,29",
      "packageSize": "200",
      "packageUnit": "g",
      "amostras": 10,
-     "mediana": "4,04",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "3,89",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Creme De Leite Piracanjuba 200g",
-     "packagePrice": "4,42",
+     "produto": "Creme De Leite Uht Leitíssimo 20% De Gordura 200g",
+     "packagePrice": "2,87",
      "packageSize": "200",
      "packageUnit": "g",
      "amostras": 6,
-     "mediana": "5,91",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "4,68",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "ovos": {
    "melhor": {
@@ -380,7 +380,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "135,95",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -391,21 +391,21 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "135,95",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "cacau em po": {
    "melhor": {
     "fonte": "Bistek",
-    "produto": "Cacau Pó Guimarães 200g 100%",
-    "packagePrice": "97,80",
+    "produto": "Achocolatado Em Pó Nescau 60% Cacau 180g",
+    "packagePrice": "108,56",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 5,
-    "mediana": "118,40",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 4,
+    "mediana": "162,17",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -416,20 +416,20 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "132,72",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Cacau Pó Guimarães 200g 100%",
-     "packagePrice": "97,80",
+     "produto": "Achocolatado Em Pó Nescau 60% Cacau 180g",
+     "packagePrice": "108,56",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 5,
-     "mediana": "118,40",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 4,
+     "mediana": "162,17",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "fermento biologico seco": {
    "melhor": {
@@ -440,7 +440,7 @@
     "packageUnit": "g",
     "amostras": 4,
     "mediana": "139,54",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -451,7 +451,7 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "106,75",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -461,10 +461,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "139,54",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "fermento quimico em po": {
    "melhor": {
@@ -475,7 +475,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "5,08",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -486,7 +486,7 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "5,79",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -496,10 +496,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "5,08",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "oleo": {
    "melhor": {
@@ -510,7 +510,7 @@
     "packageUnit": "ml",
     "amostras": 2,
     "mediana": "8,16",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -521,7 +521,7 @@
      "packageUnit": "ml",
      "amostras": 6,
      "mediana": "19,13",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -531,10 +531,10 @@
      "packageUnit": "ml",
      "amostras": 2,
      "mediana": "8,16",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "azeite": {
    "melhor": {
@@ -545,7 +545,7 @@
     "packageUnit": "ml",
     "amostras": 19,
     "mediana": "36,70",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -556,7 +556,7 @@
      "packageUnit": "ml",
      "amostras": 19,
      "mediana": "36,70",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -566,10 +566,10 @@
      "packageUnit": "ml",
      "amostras": 20,
      "mediana": "38,10",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "sal": {
    "melhor": {
@@ -580,7 +580,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "5,35",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -591,7 +591,7 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "29,58",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -601,32 +601,32 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "5,35",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "arroz": {
    "melhor": {
-    "fonte": "Zaffari",
-    "produto": "Arroz Branco O Piemonte 1kg",
-    "packagePrice": "19,40",
+    "fonte": "Bistek",
+    "produto": "Arroz Rampinelli Branco Tipo 1 1kg",
+    "packagePrice": "20,55",
     "packageSize": "5000",
     "packageUnit": "g",
-    "amostras": 13,
-    "mediana": "22,95",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 8,
+    "mediana": "26,49",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
      "produto": "Arroz Branco O Piemonte 1kg",
-     "packagePrice": "19,40",
+     "packagePrice": "20,90",
      "packageSize": "5000",
      "packageUnit": "g",
      "amostras": 13,
      "mediana": "22,95",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -634,12 +634,12 @@
      "packagePrice": "20,55",
      "packageSize": "5000",
      "packageUnit": "g",
-     "amostras": 9,
-     "mediana": "27,28",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 8,
+     "mediana": "26,49",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "feijao preto": {
    "melhor": {
@@ -650,18 +650,18 @@
     "packageUnit": "g",
     "amostras": 7,
     "mediana": "9,57",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
      "produto": "Feijão-preto Caldo Bom 1kg",
-     "packagePrice": "7,98",
+     "packagePrice": "7,78",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 10,
      "mediana": "8,88",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -671,10 +671,10 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "9,57",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "cafe soluvel": {
    "melhor": {
@@ -685,7 +685,7 @@
     "packageUnit": "g",
     "amostras": 12,
     "mediana": "32,96",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -695,8 +695,8 @@
      "packageSize": "200",
      "packageUnit": "g",
      "amostras": 17,
-     "mediana": "37,38",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "42,25",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -706,32 +706,32 @@
      "packageUnit": "g",
      "amostras": 12,
      "mediana": "32,96",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "queijo mucarela": {
    "melhor": {
     "fonte": "Zaffari",
-    "produto": "Queijo Mussarela Fatiado Tirolez 1kg",
-    "packagePrice": "39,90",
+    "produto": "Queijo Mussarela Steffenon",
+    "packagePrice": "46,90",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 19,
     "mediana": "63,27",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Queijo Mussarela Fatiado Tirolez 1kg",
-     "packagePrice": "39,90",
+     "produto": "Queijo Mussarela Steffenon",
+     "packagePrice": "46,90",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 19,
      "mediana": "63,27",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -741,32 +741,32 @@
      "packageUnit": "g",
      "amostras": 13,
      "mediana": "75,33",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "presunto cozido": {
    "melhor": {
     "fonte": "Zaffari",
-    "produto": "Presunto Cozido Fatiado Seara 350g",
-    "packagePrice": "45,66",
+    "produto": "Presunto Cozido Fatiado Sadia 180g",
+    "packagePrice": "38,83",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 10,
-    "mediana": "54,42",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "57,95",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Presunto Cozido Fatiado Seara 350g",
-     "packagePrice": "45,66",
+     "produto": "Presunto Cozido Fatiado Sadia 180g",
+     "packagePrice": "38,83",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 10,
-     "mediana": "54,42",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "57,95",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -776,10 +776,10 @@
      "packageUnit": "g",
      "amostras": 6,
      "mediana": "53,92",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "peito de frango": {
    "melhor": {
@@ -790,7 +790,7 @@
     "packageUnit": "g",
     "amostras": 15,
     "mediana": "24,90",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -801,20 +801,20 @@
      "packageUnit": "g",
      "amostras": 15,
      "mediana": "24,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Peito De Frango Desfiado Cozido Aurora 360g",
-     "packagePrice": "57,14",
+     "produto": "File Peito Frango Sadia 700g Facil",
+     "packagePrice": "24,97",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 9,
-     "mediana": "57,14",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "41,12",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "carne moida": {
    "melhor": {
@@ -823,9 +823,9 @@
     "packagePrice": "52,80",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 6,
-    "mediana": "70,35",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 7,
+    "mediana": "67,90",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -834,12 +834,12 @@
      "packagePrice": "52,80",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 6,
-     "mediana": "70,35",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 7,
+     "mediana": "67,90",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "leite em po": {
    "melhor": {
@@ -848,9 +848,9 @@
     "packagePrice": "15,42",
     "packageSize": "400",
     "packageUnit": "g",
-    "amostras": 3,
+    "amostras": 5,
     "mediana": "19,41",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -861,7 +861,7 @@
      "packageUnit": "g",
      "amostras": 9,
      "mediana": "28,26",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -869,12 +869,12 @@
      "packagePrice": "15,42",
      "packageSize": "400",
      "packageUnit": "g",
-     "amostras": 3,
+     "amostras": 5,
      "mediana": "19,41",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "amido de milho": {
    "melhor": {
@@ -885,7 +885,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "37,58",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -896,7 +896,7 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "37,58",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -906,10 +906,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "24,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "farinha de rosca": {
    "melhor": {
@@ -920,7 +920,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "9,26",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -931,7 +931,7 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "9,79",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -941,10 +941,10 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "9,26",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "coco ralado": {
    "melhor": {
@@ -955,7 +955,7 @@
     "packageUnit": "g",
     "amostras": 8,
     "mediana": "6,78",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -966,7 +966,7 @@
      "packageUnit": "g",
      "amostras": 8,
      "mediana": "6,78",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -976,10 +976,10 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "9,77",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "leite de coco": {
    "melhor": {
@@ -990,7 +990,7 @@
     "packageUnit": "ml",
     "amostras": 11,
     "mediana": "7,98",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1001,7 +1001,7 @@
      "packageUnit": "ml",
      "amostras": 11,
      "mediana": "7,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1011,10 +1011,10 @@
      "packageUnit": "ml",
      "amostras": 5,
      "mediana": "8,21",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "chocolate meio amargo": {
    "melhor": {
@@ -1025,7 +1025,7 @@
     "packageUnit": "g",
     "amostras": 14,
     "mediana": "102,53",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1036,20 +1036,20 @@
      "packageUnit": "g",
      "amostras": 14,
      "mediana": "102,53",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Chocolate Meio Amargo Garoto 80g",
-     "packagePrice": "83,50",
+     "produto": "Chocolate Meio Amargo 40% Cacau Neugebauer Pacote 80g",
+     "packagePrice": "93,88",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 8,
-     "mediana": "96,56",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 10,
+     "mediana": "130,90",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "cobertura ao leite": {
    "melhor": {
@@ -1059,8 +1059,8 @@
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 12,
-    "mediana": "65,66",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "67,58",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1070,21 +1070,21 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 12,
-     "mediana": "65,66",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "67,58",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Cobertura Dr.Oetker 350g Chocolate Meio Amargo Moeda",
+     "produto": "Cobertura Dr.Oetker 350g Chocolate Branco Moeda",
      "packagePrice": "67,66",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 17,
      "mediana": "128,50",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "granulado": {
    "melhor": {
@@ -1095,7 +1095,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "44,00",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1106,7 +1106,7 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "44,00",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1116,10 +1116,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "42,83",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "castanha de caju": {
    "melhor": {
@@ -1129,8 +1129,8 @@
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 9,
-    "mediana": "90,71",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "133,18",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1140,8 +1140,8 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 15,
-     "mediana": "139,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "157,25",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1150,11 +1150,11 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 9,
-     "mediana": "90,71",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "133,18",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "amendoim": {
    "melhor": {
@@ -1165,7 +1165,7 @@
     "packageUnit": "g",
     "amostras": 10,
     "mediana": "43,10",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1176,7 +1176,7 @@
      "packageUnit": "g",
      "amostras": 10,
      "mediana": "43,10",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1186,10 +1186,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "46,30",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "nozes": {
    "melhor": {
@@ -1200,7 +1200,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "94,40",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1211,10 +1211,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "94,40",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "uva-passa": {
    "melhor": {
@@ -1225,7 +1225,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "68,00",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1236,7 +1236,7 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "68,00",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1246,10 +1246,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "79,75",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "frutas cristalizadas": {
    "melhor": {
@@ -1293,9 +1293,9 @@
     "packagePrice": "26,89",
     "packageSize": "500",
     "packageUnit": "g",
-    "amostras": 4,
-    "mediana": "36,22",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 3,
+    "mediana": "34,98",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1304,9 +1304,9 @@
      "packagePrice": "26,89",
      "packageSize": "500",
      "packageUnit": "g",
-     "amostras": 4,
-     "mediana": "36,22",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 3,
+     "mediana": "34,98",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1314,12 +1314,12 @@
      "packagePrice": "33,98",
      "packageSize": "500",
      "packageUnit": "g",
-     "amostras": 1,
-     "mediana": "33,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 2,
+     "mediana": "34,49",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "baunilha": {
    "melhor": {
@@ -1330,7 +1330,7 @@
     "packageUnit": "ml",
     "amostras": 1,
     "mediana": "5,65",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1341,7 +1341,7 @@
      "packageUnit": "ml",
      "amostras": 1,
      "mediana": "12,48",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1351,10 +1351,10 @@
      "packageUnit": "ml",
      "amostras": 1,
      "mediana": "5,65",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "canela em po": {
    "melhor": {
@@ -1365,7 +1365,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "205,80",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1376,7 +1376,7 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "339,60",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1386,10 +1386,10 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "205,80",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "gelatina em po": {
    "melhor": {
@@ -1400,7 +1400,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "12,28",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1411,7 +1411,7 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "12,28",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1421,10 +1421,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "13,38",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "requeijao cremoso": {
    "melhor": {
@@ -1435,7 +1435,7 @@
     "packageUnit": "g",
     "amostras": 13,
     "mediana": "11,85",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1446,7 +1446,7 @@
      "packageUnit": "g",
      "amostras": 13,
      "mediana": "11,85",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1454,12 +1454,12 @@
      "packagePrice": "8,72",
      "packageSize": "200",
      "packageUnit": "g",
-     "amostras": 11,
-     "mediana": "10,29",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 10,
+     "mediana": "10,28",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "cream cheese": {
    "melhor": {
@@ -1468,9 +1468,9 @@
     "packagePrice": "7,41",
     "packageSize": "150",
     "packageUnit": "g",
-    "amostras": 12,
+    "amostras": 10,
     "mediana": "12,33",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1480,8 +1480,8 @@
      "packageSize": "150",
      "packageUnit": "g",
      "amostras": 8,
-     "mediana": "11,94",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "12,23",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1489,23 +1489,23 @@
      "packagePrice": "7,41",
      "packageSize": "150",
      "packageUnit": "g",
-     "amostras": 12,
+     "amostras": 10,
      "mediana": "12,33",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "iogurte natural": {
    "melhor": {
     "fonte": "Bistek",
-    "produto": "Iogurte Holandês Natural Integral 1l",
-    "packagePrice": "7,71",
+    "produto": "Iogurte Integral Salubi Natural Zero Açúcar 750g",
+    "packagePrice": "7,53",
     "packageSize": "500",
     "packageUnit": "g",
     "amostras": 20,
     "mediana": "12,23",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1516,20 +1516,20 @@
      "packageUnit": "g",
      "amostras": 11,
      "mediana": "12,41",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Iogurte Holandês Natural Integral 1l",
-     "packagePrice": "7,71",
+     "produto": "Iogurte Integral Salubi Natural Zero Açúcar 750g",
+     "packagePrice": "7,53",
      "packageSize": "500",
      "packageUnit": "g",
      "amostras": 20,
      "mediana": "12,23",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "chantilly": {
    "melhor": {
@@ -1540,7 +1540,7 @@
     "packageUnit": "ml",
     "amostras": 2,
     "mediana": "139,00",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1551,7 +1551,7 @@
      "packageUnit": "ml",
      "amostras": 2,
      "mediana": "139,00",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1561,10 +1561,10 @@
      "packageUnit": "ml",
      "amostras": 1,
      "mediana": "148,20",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "doce de leite": {
    "melhor": {
@@ -1575,7 +1575,7 @@
     "packageUnit": "g",
     "amostras": 11,
     "mediana": "22,64",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1586,20 +1586,20 @@
      "packageUnit": "g",
      "amostras": 11,
      "mediana": "22,64",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Doce De Leite La Serenissima 400g",
-     "packagePrice": "22,65",
+     "produto": "Doce De Leite Reserva Minas Vidro 650g",
+     "packagePrice": "17,74",
      "packageSize": "400",
      "packageUnit": "g",
-     "amostras": 14,
-     "mediana": "44,55",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 13,
+     "mediana": "29,95",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "goiabada": {
    "melhor": {
@@ -1610,7 +1610,7 @@
     "packageUnit": "g",
     "amostras": 1,
     "mediana": "35,80",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1621,21 +1621,21 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "35,80",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "banana prata": {
    "melhor": {
-    "fonte": "Zaffari",
-    "produto": "Banana Prata Orgânica Naturale 800g",
-    "packagePrice": "9,99",
+    "fonte": "Bistek",
+    "produto": "Banana Caturra Embalagem 1.15kg Aprox. 9 Unid.",
+    "packagePrice": "6,80",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 5,
-    "mediana": "15,64",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 4,
+    "mediana": "11,41",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1646,42 +1646,42 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "15,64",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Banana Da Terra Embalagem 1.2kg Aprox. 6 Unid.",
-     "packagePrice": "13,72",
+     "produto": "Banana Caturra Embalagem 1.15kg Aprox. 9 Unid.",
+     "packagePrice": "6,80",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 3,
-     "mediana": "15,20",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 4,
+     "mediana": "11,41",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "maca": {
    "melhor": {
     "fonte": "Zaffari",
-    "produto": "Maçã Turma da Mônica Fischer 1kg",
-    "packagePrice": "8,99",
+    "produto": "Maçã Gala Naturale 1kg",
+    "packagePrice": "9,98",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 4,
-    "mediana": "10,98",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "12,48",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Maçã Turma da Mônica Fischer 1kg",
-     "packagePrice": "8,99",
+     "produto": "Maçã Gala Naturale 1kg",
+     "packagePrice": "9,98",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 4,
-     "mediana": "10,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "12,48",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1689,12 +1689,12 @@
      "packagePrice": "14,40",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 4,
-     "mediana": "14,80",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 3,
+     "mediana": "15,20",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "limao taiti": {
    "melhor": {
@@ -1705,7 +1705,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "7,90",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1716,10 +1716,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "7,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "laranja": {
    "melhor": {
@@ -1730,7 +1730,7 @@
     "packageUnit": "g",
     "amostras": 1,
     "mediana": "6,78",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1741,7 +1741,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "8,70",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1751,45 +1751,45 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "6,78",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "batata": {
    "melhor": {
-    "fonte": "Zaffari",
-    "produto": "Batata Branca Embalagem com 1kg",
-    "packagePrice": "4,99",
+    "fonte": "Bistek",
+    "produto": "Batata Econômica 1 Kg Pct",
+    "packagePrice": "6,68",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 4,
-    "mediana": "9,49",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 3,
+    "mediana": "7,20",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Batata Branca Embalagem com 1kg",
-     "packagePrice": "4,99",
+     "produto": "Batata-branca",
+     "packagePrice": "8,99",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 4,
-     "mediana": "9,49",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "9,98",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
-     "produto": "Nhoque Da Boa 1kg Batata",
-     "packagePrice": "25,72",
+     "produto": "Batata Econômica 1 Kg Pct",
+     "packagePrice": "6,68",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 1,
-     "mediana": "25,72",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 3,
+     "mediana": "7,20",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "cebola": {
    "melhor": {
@@ -1798,9 +1798,9 @@
     "packagePrice": "10,80",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 2,
-    "mediana": "13,63",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 1,
+    "mediana": "10,80",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1811,7 +1811,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "18,76",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1819,62 +1819,62 @@
      "packagePrice": "10,80",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 2,
-     "mediana": "13,63",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 1,
+     "mediana": "10,80",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "alho": {
    "melhor": {
     "fonte": "Bistek",
-    "produto": "Alho Descascado Fresco 500g",
-    "packagePrice": "51,48",
+    "produto": "Alho Descascado Fresco 150g",
+    "packagePrice": "78,87",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 2,
-    "mediana": "65,17",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 1,
+    "mediana": "78,87",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Bistek",
-     "produto": "Alho Descascado Fresco 500g",
-     "packagePrice": "51,48",
+     "produto": "Alho Descascado Fresco 150g",
+     "packagePrice": "78,87",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 2,
-     "mediana": "65,17",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 1,
+     "mediana": "78,87",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "tomate": {
    "melhor": {
     "fonte": "Zaffari",
     "produto": "Tomate Longa Vida",
-    "packagePrice": "21,90",
+    "packagePrice": "19,90",
     "packageSize": "1000",
     "packageUnit": "g",
     "amostras": 1,
-    "mediana": "21,90",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "19,90",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
      "produto": "Tomate Longa Vida",
-     "packagePrice": "21,90",
+     "packagePrice": "19,90",
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 1,
-     "mediana": "21,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "19,90",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "milho verde": {
    "melhor": {
@@ -1885,7 +1885,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "3,09",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1896,7 +1896,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "3,09",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1906,10 +1906,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "3,13",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "ervilha congelada": {
    "melhor": {
@@ -1920,7 +1920,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "4,49",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1931,7 +1931,7 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "4,49",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1941,10 +1941,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "3,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "atum": {
    "melhor": {
@@ -1954,8 +1954,8 @@
     "packageSize": "170",
     "packageUnit": "g",
     "amostras": 6,
-    "mediana": "14,65",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "15,91",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -1965,8 +1965,8 @@
      "packageSize": "170",
      "packageUnit": "g",
      "amostras": 6,
-     "mediana": "14,65",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "15,91",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -1976,10 +1976,10 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "11,99",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "sardinha": {
    "melhor": {
@@ -1990,7 +1990,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "15,40",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2001,10 +2001,10 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "15,40",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "vinagre": {
    "melhor": {
@@ -2015,7 +2015,7 @@
     "packageUnit": "ml",
     "amostras": 2,
     "mediana": "1,63",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2026,7 +2026,7 @@
      "packageUnit": "ml",
      "amostras": 2,
      "mediana": "1,63",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2036,10 +2036,10 @@
      "packageUnit": "ml",
      "amostras": 2,
      "mediana": "3,19",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "molho de tomate": {
    "melhor": {
@@ -2048,9 +2048,9 @@
     "packagePrice": "2,79",
     "packageSize": "340",
     "packageUnit": "g",
-    "amostras": 19,
-    "mediana": "5,24",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 20,
+    "mediana": "5,18",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2061,7 +2061,7 @@
      "packageUnit": "g",
      "amostras": 20,
      "mediana": "18,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2069,34 +2069,34 @@
      "packagePrice": "2,79",
      "packageSize": "340",
      "packageUnit": "g",
-     "amostras": 19,
-     "mediana": "5,24",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 20,
+     "mediana": "5,18",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "maionese": {
    "melhor": {
-    "fonte": "Bistek",
-    "produto": "Maionese Salada 500g Sache",
-    "packagePrice": "7,69",
+    "fonte": "Zaffari",
+    "produto": "Maionese Tradicional Salada 500g",
+    "packagePrice": "6,99",
     "packageSize": "500",
     "packageUnit": "g",
-    "amostras": 5,
-    "mediana": "9,36",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 4,
+    "mediana": "12,48",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
      "fonte": "Zaffari",
-     "produto": "Maionese Tradicional Salada Sachê 500g",
-     "packagePrice": "8,89",
+     "produto": "Maionese Tradicional Salada 500g",
+     "packagePrice": "6,99",
      "packageSize": "500",
      "packageUnit": "g",
      "amostras": 4,
-     "mediana": "9,94",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "12,48",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2106,10 +2106,10 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "9,36",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "ketchup": {
    "melhor": {
@@ -2120,7 +2120,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "6,99",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2131,7 +2131,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "6,99",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2141,10 +2141,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "8,74",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "mostarda": {
    "melhor": {
@@ -2155,7 +2155,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "9,74",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2166,7 +2166,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "9,74",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2176,10 +2176,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "11,32",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "bacon": {
    "melhor": {
@@ -2190,7 +2190,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "99,92",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2201,10 +2201,10 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "99,92",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "linguica calabresa": {
    "melhor": {
@@ -2215,7 +2215,7 @@
     "packageUnit": "g",
     "amostras": 8,
     "mediana": "41,52",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2225,8 +2225,8 @@
      "packageSize": "1000",
      "packageUnit": "g",
      "amostras": 17,
-     "mediana": "49,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "49,95",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2236,10 +2236,10 @@
      "packageUnit": "g",
      "amostras": 8,
      "mediana": "41,52",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "salsichao": {
    "melhor": {
@@ -2250,7 +2250,7 @@
     "packageUnit": "g",
     "amostras": 7,
     "mediana": "27,96",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2261,7 +2261,7 @@
      "packageUnit": "g",
      "amostras": 7,
      "mediana": "27,96",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2271,10 +2271,10 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "28,78",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "acucar demerara": {
    "melhor": {
@@ -2285,7 +2285,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "9,78",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2296,7 +2296,7 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "7,49",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2306,10 +2306,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "9,78",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "farinha de trigo integral": {
    "melhor": {
@@ -2320,7 +2320,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "6,79",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2331,7 +2331,7 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "6,79",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2341,10 +2341,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "5,45",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "farelo de aveia": {
    "melhor": {
@@ -2353,9 +2353,9 @@
     "packagePrice": "10,27",
     "packageSize": "500",
     "packageUnit": "g",
-    "amostras": 12,
+    "amostras": 11,
     "mediana": "20,26",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2366,7 +2366,7 @@
      "packageUnit": "g",
      "amostras": 14,
      "mediana": "17,08",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2374,12 +2374,12 @@
      "packagePrice": "10,27",
      "packageSize": "500",
      "packageUnit": "g",
-     "amostras": 12,
+     "amostras": 11,
      "mediana": "20,26",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "fuba": {
    "melhor": {
@@ -2390,7 +2390,7 @@
     "packageUnit": "g",
     "amostras": 2,
     "mediana": "13,34",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2401,10 +2401,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "13,34",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "polvilho azedo": {
    "melhor": {
@@ -2415,7 +2415,7 @@
     "packageUnit": "g",
     "amostras": 1,
     "mediana": "6,69",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2426,7 +2426,7 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "7,99",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2436,10 +2436,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "6,69",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "polvilho doce": {
    "melhor": {
@@ -2450,7 +2450,7 @@
     "packageUnit": "g",
     "amostras": 1,
     "mediana": "8,59",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2461,7 +2461,7 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "8,59",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2471,10 +2471,10 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "38,55",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "goma de tapioca": {
    "melhor": {
@@ -2485,7 +2485,7 @@
     "packageUnit": "g",
     "amostras": 3,
     "mediana": "6,98",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2496,7 +2496,7 @@
      "packageUnit": "g",
      "amostras": 3,
      "mediana": "6,98",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2506,10 +2506,10 @@
      "packageUnit": "g",
      "amostras": 4,
      "mediana": "6,56",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "pao de forma": {
    "melhor": {
@@ -2519,8 +2519,8 @@
     "packageSize": "500",
     "packageUnit": "g",
     "amostras": 6,
-    "mediana": "10,41",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "mediana": "10,93",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2530,8 +2530,8 @@
      "packageSize": "500",
      "packageUnit": "g",
      "amostras": 6,
-     "mediana": "10,41",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "mediana": "10,93",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2541,10 +2541,10 @@
      "packageUnit": "g",
      "amostras": 6,
      "mediana": "13,52",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "queijo parmesao": {
    "melhor": {
@@ -2553,9 +2553,9 @@
     "packagePrice": "102,83",
     "packageSize": "1000",
     "packageUnit": "g",
-    "amostras": 16,
-    "mediana": "152,50",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "amostras": 14,
+    "mediana": "138,70",
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2566,7 +2566,7 @@
      "packageUnit": "g",
      "amostras": 20,
      "mediana": "157,30",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2574,12 +2574,12 @@
      "packagePrice": "102,83",
      "packageSize": "1000",
      "packageUnit": "g",
-     "amostras": 16,
-     "mediana": "152,50",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "amostras": 14,
+     "mediana": "138,70",
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "queijo minas padrao": {
    "melhor": {
@@ -2590,7 +2590,7 @@
     "packageUnit": "g",
     "amostras": 1,
     "mediana": "71,87",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2601,7 +2601,7 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "104,88",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2611,10 +2611,10 @@
      "packageUnit": "g",
      "amostras": 1,
      "mediana": "71,87",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "nata": {
    "melhor": {
@@ -2625,7 +2625,7 @@
     "packageUnit": "g",
     "amostras": 6,
     "mediana": "129,90",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2636,7 +2636,7 @@
      "packageUnit": "g",
      "amostras": 6,
      "mediana": "129,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     },
     {
      "fonte": "Bistek",
@@ -2646,10 +2646,10 @@
      "packageUnit": "g",
      "amostras": 2,
      "mediana": "131,00",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   },
   "ricota": {
    "melhor": {
@@ -2660,7 +2660,7 @@
     "packageUnit": "g",
     "amostras": 5,
     "mediana": "38,90",
-    "atualizadoEm": "2026-12-28T09:12:56+00:00"
+    "atualizadoEm": "2026-12-29T09:12:41+00:00"
    },
    "candidatos": [
     {
@@ -2671,10 +2671,10 @@
      "packageUnit": "g",
      "amostras": 5,
      "mediana": "38,90",
-     "atualizadoEm": "2026-12-28T09:12:56+00:00"
+     "atualizadoEm": "2026-12-29T09:12:41+00:00"
     }
    ],
-   "atualizadoEm": "2026-12-28T09:12:56+00:00"
+   "atualizadoEm": "2026-12-29T09:12:41+00:00"
   }
  }
 }
